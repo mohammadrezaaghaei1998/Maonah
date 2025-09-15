@@ -1,0 +1,482 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC</title>
+     <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+  
+  <style>
+    body {
+      margin: 0;
+      background: #dcdcdc;
+    
+    }
+
+
+
+     #loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .building {
+            display: flex;
+            gap: 5px;
+        }
+
+        .block {
+            width: 30px;
+            height: 0;
+            background: #E47866;
+            animation: build 1s ease-in-out forwards;
+        }
+
+        .block:nth-child(1) { animation-delay: 0.2s; }
+        .block:nth-child(2) { animation-delay: 0.4s; }
+        .block:nth-child(3) { animation-delay: 0.6s; }
+        .block:nth-child(4) { animation-delay: 0.8s; }
+        .block:nth-child(5) { animation-delay: 1s; }
+
+            @keyframes build {
+            to {
+                height: 80px;
+            }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            font-family: "Josefin Sans", sans-serif;
+            font-size: 1.2rem;
+            color: #333;
+            letter-spacing: 2px;
+        }
+
+
+
+
+
+
+
+    .main-wrapper {
+      width: 100%;
+      height: 100vh;
+      background: #fff;
+      padding: 40px 60px;
+      display: flex;
+      flex-direction: column;
+    }
+
+ 
+
+    /* Content layout */
+    .content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Left Column */
+    .left-col {
+      flex: 1;
+      /* display: flex;
+      flex-direction: column; */
+      justify-content: center;
+    }
+    .lab-title {
+      font-size: 72px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .lab-title h2{
+      font-size: 32px;
+      
+    }
+    .rotated-num {
+      font-size: 40px;
+      font-weight: bold;
+      transform: rotate(-90deg);
+      margin-bottom: 120px;
+    }
+    .info-text {
+      font-size: 12px;
+      color: #444;
+      margin-bottom: 12px;
+      max-width: 280px;
+    }
+
+    /* Right Column */
+    .right-col {
+      flex: 1;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      position: relative;
+    }
+    .bg-block {
+      position: absolute;
+      right: 0;
+      /* top: 0; */
+      width: 110%;
+      height: 40%;
+      background: #E47866;
+      z-index: 1;
+    }
+    .right-col img {
+      /* max-height: 500px; */
+      width: 70%;
+      position: relative;
+      z-index: 2;
+      filter: grayscale(100%);
+    }
+    .vertical-label {
+      position: absolute;
+      right: -60px;
+      top: 50%;
+      transform: rotate(90deg) translateY(-50%);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      z-index: 3;
+    }
+    .col-top p{
+        margin: 30px;
+        font-size: 15px;
+        color: rgb(187, 187, 187);
+    }
+
+
+/* Bottom-right stylish design */
+    .bottom-design {
+        position: absolute;
+        bottom: 30px;
+        right: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        z-index: 5;
+    }
+    .bottom-design span {
+        width: 80px;
+        height: 3px;
+        background: #333;
+        border-radius: 2px;
+        opacity: 0.8;
+        transition: 0.3s;
+    }
+    .bottom-design span:nth-child(2) {
+        width: 60px;
+        background: #E47866; /* accent color */
+    }
+    .bottom-design span:nth-child(3) {
+        width: 40px;
+    }
+    .bottom-design span:hover {
+        opacity: 1;
+        transform: scaleX(1.1);
+    }
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+        text-align: center;
+      }
+      .lab-title {
+        font-size: 48px;
+      }
+      .rotated-num {
+        transform: rotate(0);
+        margin-bottom: 20px;
+      }
+      .bg-block {
+        width: 100%;
+        height: 50%;
+        top: auto;
+        bottom: 0;
+      }
+      .right-col img {
+        max-height: 300px;
+      }
+      .vertical-label {
+        right: -40px;
+        font-size: 10px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+
+
+    <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+
+
+    <div id="loader">
+        <div class="building">
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+        </div>
+        <p class="loading-text">Designing your experience...</p>
+    </div>
+
+ 
+    <!-- Page Preloder -->
+    <!-- <div id="preloder">
+        <div class="loader"></div>
+    </div> -->
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img  src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                       <ul>
+                            <li  class="active"><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                             <li><a href="{% url 'news' %}">News</a></li>
+                             <li><a href="{% url 'careers' %}">Careers</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+
+
+
+
+
+
+    <div class="main-wrapper">
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Left -->
+            <div class="left-col">
+ 
+                <div class="lab-title">Maonah. <h2>Engineering Consultancy</h2></div>
+                <div class="rotated-num">100</div>
+                
+                <div class="info-text">
+                    Nulla facilisi. Donec euismod sapien non magna tempor, ut egestas leo vulputate.3
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="right-col">
+                <div class="bg-block"></div>
+                <img src="{% static 'img/index1.png' %}" alt="Villa Sketch">
+                <div class="vertical-label">
+                    XLAB MATERIALS OF CREATION 2019
+                </div>
+            </div>
+
+
+            <div class="bottom-design">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- jQuery Mousewheel plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+
+    <!-- Js Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Js Plugins -->
+    <!-- <script src="{% static 'js/jquery-3.3.1.min.js' %}"></script> -->
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/jquery.slicknav.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/slick.min.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/header.js' %}"></script>
+    <script src="{% static 'js/backtoup.js' %}"></script>
+
+
+    <script>
+        document.getElementById("toggle-services").addEventListener("click", function () {
+            const hiddenServices = document.querySelectorAll(".services__item.hidden");
+            const btn = this;
+
+            if (btn.textContent === "View All") {
+                hiddenServices.forEach(item => item.classList.add("show"));
+                btn.textContent = "Show Less";
+            } else {
+                hiddenServices.forEach(item => item.classList.remove("show"));
+                btn.textContent = "View All";
+            }
+        });
+
+
+    </script>
+
+
+
+    <script>
+        const projectModalEl = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalClient = document.getElementById('modalClient');
+        const modalYear = document.getElementById('modalYear');
+        const modalDesc = document.getElementById('modalDesc');
+        const modalCarousel = document.getElementById('modalCarousel');
+
+        projectModalEl.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            const projectId = button.getAttribute('data-project');
+            const project = document.getElementById(projectId);
+
+            // Remove hover class from the clicked item
+            const clickedItem = button.closest('.project__slider__item');
+            clickedItem.classList.remove('hovered');
+
+            // Update modal text & carousel
+            modalTitle.textContent = project.dataset.title;
+            modalClient.textContent = project.dataset.client;
+            modalYear.textContent = project.dataset.year;
+            modalDesc.textContent = project.dataset.desc;
+
+            const images = project.dataset.images.split(',');
+            modalCarousel.innerHTML = '';
+            images.forEach(img => {
+                const item = document.createElement('div');
+                item.className = 'item';
+                item.innerHTML = `<img src="{% static '${img}' %}" class="w-100" />`;
+                modalCarousel.appendChild(item);
+            });
+
+            $(modalCarousel).trigger('destroy.owl.carousel');
+            $(modalCarousel).owlCarousel({
+                items: 3,
+                margin: 10,
+                loop: true,
+                nav: true,
+                dots: true
+            });
+            
+        });
+
+
+    </script>
+    <script>
+        $('.sd').click(function(){
+            $('.hero, .content').addClass('scrolled');
+        });
+
+        $('.hero').mousewheel(function(e){
+            if( e.deltaY < 0 ){
+                $('.hero, .content').addClass('scrolled');
+                return false;
+            }
+        });
+        $(window).mousewheel(function(e){
+            if( $('.hero.scrolled').length ){
+                if( $(window).scrollTop() == 0 && e.deltaY > 0 ){
+                    $('.hero, .content').removeClass('scrolled');
+                }
+            }
+        });
+    </script>
+
+
+    <script>
+        window.addEventListener("load", () => {
+            const loader = document.getElementById("loader");
+            const content = document.getElementById("content");
+
+            setTimeout(() => {
+            loader.style.opacity = "0";
+            loader.style.transition = "opacity 0.8s ease";
+            setTimeout(() => {
+                loader.style.display = "none";
+                content.style.display = "block";
+            }, 800);
+            }, 2000);
+        });
+    </script>
+
+
+
+</body>
+
+</html>

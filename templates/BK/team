@@ -1,0 +1,1032 @@
+   {% load static %}
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | Our Team</title>
+     <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/team.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/aboutus.css' %}" type="text/css">
+</head>
+
+<body>
+    
+
+
+    <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+
+ 
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img  src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li ><a href="{% url 'index' %}">Home</a></li>
+                            <li  ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li class="active"><a href="{% url 'our-team' %}">Team</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+   
+   <!-- Team Section Begin -->
+    <!-- <section class="team spad">
+        <div class="container">
+            <div class="row"  id="team-container">
+                <div class="col-lg-9 col-md-8 col-sm-6">
+                    <div class="section-title">
+                        <span>Our Team</span>
+                        <h2>Meet our team</h2>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="team__btn">
+                        <a href="javascript:void(0);" id="toggle-team" class="primary-btn normal-btn">View All</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 team__item">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-1.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5>Eng. ALI NASSER SALIM AL QASIMI </h5>
+                                <span>Founder & Chairman</span>
+                            </div>
+                            <p><strong>Bachelor of Science (Civil Engineering) </strong>
+                                Sultan Qaboos University, Muscat, Oman.
+                                 Member of the ‘Oman Society of Engineers’.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-2.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5>DBHARATH GOPAL DK</h5>
+                                <span>General Manager</span>
+                            </div>
+                            <p>EPBM (Int’l-Ex.MBA) IIM-Calcutta, India 
+                                Bachelor of Architecture, UVCE-Bangalore University, India
+                                Member of the ‘Project Management Institute.
+                                Member of the ‘Oman Society of Engineers.
+                                Member of the ‘Indian Council of Architecture
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-3.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5> WILFRED ASAMOAH </h5>
+                                <span>Business Associate</span>
+                            </div>
+                            <p>Master Degree, Construction Management Heriot-Watt University, UK
+                                Bachelor of Science, Quantity Surveying-University of Greenwich, UK
+                                Fellowship ‘The Royal Institute of Charted Surveyors’.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-4.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5> ARUNA.T</h5>
+                                <span> Project Manager</span>
+                            </div>
+                            <p>Master of Architecture, SPA-New Delhi, India
+                                Bachelor of Architecture, DSCE-Bangalore University, India
+                                Member of the ‘Indian Council of Architecture’.
+                                Member of the ‘Oman Society of Engineers.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-5.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5> ASILA AL MAWALI</h5>
+                                <span> Quantity Surveyor</span>
+                            </div>
+                            <p> Bachelor of Technology, University of Technology-Muscat, Oman
+                                Diploma (Quantity Survey), University of Technology-Muscat, Oman
+                                Member of the ‘Oman Society of Engineers.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-6.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5> NIRUPAMA</h5>
+                                <span>  Design Consultant</span>
+                            </div>
+                            <p>  Bachelor of Architecture, RVCE-Bangalore University, India
+                                    Member of the ‘Oman Society of Engineers.
+                                    Member of the ‘Indian Council of Architecture
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-7.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5> MAHESH H </h5>
+                                <span>MEP Manager</span>
+                            </div>
+                            <p> Masters of Engineering, Bangalore University, Karnataka, India
+                                 Bachelor of Engineering (E&E), Mysore University, Karnataka, India
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-8.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5>  BIBINRAJ BABURAJ </h5>
+                                <span>Sr. Project Engineer</span>
+                            </div>
+                            <p> Master of Engineering, Anna University-Chennai, India
+                                Bachelor of Technology, NSSCE-Kerala, India
+                                Member of the ‘Oman Society of Engineers.
+                                Member of the ‘Indian Institute of Engineers
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-9.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5>SURENDRA</h5>
+                                <span>Structural Consultant</span>
+                            </div>
+                            <p> Master of Engineering (Structure), UVCE-Bangalore University, India
+                                Bachelor of Engineering, UVCE-Bangalore University, India
+                                Member of the ‘Indian Institute of Engineers.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 team__item hidden">
+                    <div class="team__item set-bg" data-setbg="{% static 'img/team/team-10.png' %}">
+                        <div class="team__text">
+                            <div class="team__title">
+                                <h5>Administration Manager</h5>
+                                <span>Structural Consultant</span>
+                            </div>
+                            <p> Master of Engineering (Structure), UVCE-Bangalore University, India
+                                Bachelor of Engineering, UVCE-Bangalore University, India
+                                Member of the ‘Indian Institute of Engineers.
+                            </p>
+                            <div class="team__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Team Section End -->
+
+<style>
+    .number-section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .number {
+        font-size: 32vw;
+        font-weight: 900;
+        background: url("{% static 'img/project/project-p1.jpg' %}") no-repeat center;
+        background-size: cover;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1;
+        font-family: Arial, sans-serif;
+
+        clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+    }
+
+
+    .text {
+      margin-top: 10px;
+    }
+
+    .text h2 {
+      font-size: 2rem;
+      color: #0a0a23;
+      margin: 0;
+    }
+
+    .text p {
+      font-size: 1rem;
+      color: #333;
+      margin: 5px 0 0;
+    }
+
+    /* .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; 
+        text-align: center;
+        height: 100%; 
+    }
+
+    @media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        text-align: left;
+        align-items: center; 
+        justify-content: center; 
+    }
+
+    .text {
+        margin-left: 20px;
+    }
+    } */
+
+    .hero-title{
+        display: flex;
+        align-items: center;
+        justify-content: center; 
+        text-align: center;
+        height: 100%; 
+    }
+
+    .hero{
+         display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; 
+        text-align: center;
+        height: 100%; 
+    }
+
+
+
+    /* .hero-inner{
+    
+        display: table;
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+    
+    } */
+
+  </style>
+
+
+
+
+
+
+  
+    <div class="hero">
+        <div class="hero-inner">
+            <div class="hero-title ">
+                <div class="number">12</div>
+                    <div class="text">
+                        <h2>25 YEARS</h2>
+                        <p>of Logistics Experience</p>
+                    </div>
+                </div>
+            <a href="#" class="sd">Scroll Down</a>
+        </div>
+    </div>
+
+<!-- 
+  <section class="h-100 number-section">
+        <div class="container">
+            <div class="number">12</div>
+            <div class="text">
+            <h2>25 YEARS</h2>
+            <p>of Logistics Experience</p>
+            </div>
+        </div>
+  </section> -->
+
+ <!-- <div class="content clearfix">
+
+    <section class="our-webcoderskull padding-lg p-5 mt-5">
+            <div class="row mt-5"  id="team-container">
+                <div class="col-lg-9 col-md-8 col-sm-6 mt-5">
+                    <div class="section-title">
+                        <span>Our Team</span>
+                        <h2>Meet our team</h2>
+                    </div>
+                </div>
+            </div>
+           
+            <ul class="row">
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-1.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">Eng. ALI NASSER SALIM AL QASIMI </a></h3>
+                        <p>Founder & Chairman</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-2.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="#">DBHARATH GOPAL DK</a></h3>
+                        <p>General Manager</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-3.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">WILFRED ASAMOAH</a></h3>
+                        <p>Business Associate</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-4.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">ARUNA.T</a></h3>
+                        <p>Project Manager</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-5.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">ASILA AL MAWALI</a></h3>
+                        <p>Quantity Surveyor</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-6.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">NIRUPAMA</a></h3>
+                        <p>Design Consultant</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-7.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">MAHESH H</a></h3>
+                        <p>MEP Manager</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-8.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">BIBINRAJ BABURAJ</a></h3>
+                        <p>Sr. Project Engineer</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-9.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">SURENDRA</a></h3>
+                        <p>Structural Consultant</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="col-12 col-md-6 col-lg-2">
+                    <div class="cnt-block equal-hight" style="height: 349px;">
+                        <figure><img src="{% static 'img/team/team-10.png' %}" class="img-responsive" alt=""></figure>
+                        <h3><a href="http://www.webcoderskull.com/">PRASAD KARAKHETI</a></h3>
+                        <p>Administration Manager.</p>
+                        <ul class="follow-us clearfix">
+                        <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </li>
+            
+            </ul>
+        </div>
+    </section>
+</div> -->
+
+
+<!-- <style>
+
+
+    .poster {
+      position: relative;
+      width: 600px;
+      height: 800px;
+    }
+
+    .diamond {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      transform: rotate(45deg);
+      overflow: hidden;
+    }
+
+    .diamond img {
+     
+      object-fit: cover;
+      transform: rotate(-45deg) translate(-20%, -20%);
+    }
+
+    .diamond .text {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      width: 100%;
+      font-size: 12px;
+      transform: rotate(-45deg);
+      color: black !important;
+    }
+
+    .d1 { top: 20px; left: 200px; }
+    .d2 { top: 200px; left: 40px; }
+    .d3 { top: 200px; left: 360px; }
+    .d4 { top: 380px; left: 200px; }
+
+    /* Title */
+    .title {
+      position: absolute;
+      bottom: 20px;
+      right: -80px;
+      transform: rotate(45deg);
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .subtitle {
+      color: #ff3333;
+      font-size: 14px;
+      font-weight: bold;
+    }
+</style>
+
+
+ <div class="content clearfix d-flex justify-content-center" style="height: 100vh !important;">
+    <section>
+        <div class="poster">
+
+            <div class="diamond d1">
+                <img src="{% static 'img/team/team-10.png' %}" alt="Speaker 1">
+                <div class="text">Share Talks<br>Share Ideas</div>
+            </div>
+
+            <div class="diamond d2">
+                <img src="{% static 'img/team/team-1.png' %}" alt="Speaker 2">
+                <div class="text">Speaker Name<br>Details</div>
+            </div>
+
+            <div class="diamond d3">
+                <img src="{% static 'img/team/team-2.png' %}" alt="Speaker 3">
+                <div class="text">Speaker Name<br>Details</div>
+            </div>
+
+            <div class="diamond d4">
+                <img src="{% static 'img/team/team-3.png' %}" alt="Speaker 4">
+                <div class="text">Speaker Name<br>Details</div>
+            </div>
+
+            <div class="title">
+                현대카드 Super Talk 02<br>
+                <span class="subtitle">Breaking the Trend, Making the Trend</span>
+            </div>
+        </div>
+
+    </section>
+ </div> -->
+
+<style>
+.poster-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.poster {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--bg, #fff);
+  border-radius: 14px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.diamond-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  place-items: center;
+  padding: 40px;
+}
+
+
+.diamond-inner {
+  transform: rotate(-45deg);
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.poster-title {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-5deg);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.poster{
+  position:relative;
+  width:clamp(320px, 78vw, 820px);
+  aspect-ratio:3/4; 
+  background:var(--bg, #fff);
+  overflow:hidden;
+  border-radius:14px;
+  isolation:isolate;
+  height: 100vh;
+}
+
+.poster::after{
+  content:""; 
+  position:absolute; 
+  inset:-10%;
+  pointer-events:none; 
+  mix-blend-mode:multiply;
+}
+
+.diamond{ 
+  position:absolute; 
+  width:25%; 
+  aspect-ratio:1/1; 
+  transform:rotate(45deg); 
+  overflow:hidden; 
+  border-radius:8px; 
+  box-shadow:0 16px 40px rgba(0,0,0,.55); 
+}
+.diamond .media{ 
+  position:absolute; 
+  inset:-20%; 
+  transform:rotate(-45deg); 
+  width:140%; 
+  height:140%; 
+  object-fit:cover; 
+  filter:grayscale(100%); 
+}
+
+.d1{ top:6%; left:38%; }
+.d2{ top:28%; left:20%; }
+.d3{ top:50%; left:38%; }
+.d4{ top:72%; left:20%; }
+.d5{ top:12%; left:60%; }
+.d6{ top:34%; left:70%; }
+.d7{ top:56%; left:60%; }
+.d8{ top:78%; left:70%; }
+.d9{ top:40%; left:5%; }
+.d10{ top:85%; left:45%; }
+
+.tag{ 
+  position:absolute; 
+  font-size:clamp(10px, 1.6vw, 14px); 
+  line-height:1.3; 
+  letter-spacing:.02em; 
+  color:var(--muted, #444); 
+  max-width:32ch; 
+}
+.tag strong{ 
+  color:var(--ink, #000); 
+  font-weight:700 
+}
+
+.t1{ top:32%; left:6%; transform:rotate(-45deg); }
+.t2{ top:28%; left:62%; transform:rotate(-45deg); }
+.t3{ top:48%; left:70%; transform:rotate(-45deg); }
+.t4{ top:86%; left:60%; transform:rotate(-45deg); }
+.t5{ top:18%; left:80%; transform:rotate(-45deg); }
+.t6{ top:38%; left:88%; transform:rotate(-45deg); }
+.t7{ top:60%; left:78%; transform:rotate(-45deg); }
+.t8{ top:82%; left:88%; transform:rotate(-45deg); }
+.t9{ top:50%; left:-2%; transform:rotate(-45deg); }
+.t10{ top:92%; left:55%; transform:rotate(-45deg); }
+
+.big-title{ 
+  position:absolute; 
+  right:-26%; 
+  bottom:6%; 
+  transform:rotate(22deg); 
+  transform-origin:bottom right; 
+  text-align:right; 
+}
+.big-title h1{ 
+  margin:0; 
+  font-weight:800; 
+  font-size:clamp(24px, 6.5vw, 48px); 
+  letter-spacing:.02em; 
+}
+.big-title .sub{ 
+  margin-top:.25rem; 
+  font-weight:700; 
+  color:var(--accent, #ff6b6b); 
+  font-size:clamp(12px, 2.4vw, 16px); 
+}
+.kr{ font-family:"Noto Sans KR", Montserrat, sans-serif; }
+
+@media (max-width:520px){
+  .poster{ border-radius:10px }
+  .big-title{ right:-35% }
+}
+</style>
+
+<div class="content clearfix">
+    <div class="poster-container">
+
+        <div class="poster" >   
+             <div class="diamond-grid">
+
+                <!-- 10 Diamond Images -->
+                <figure class="diamond d1">
+                    <img class="media" alt="Speaker 1" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d2">
+                    <img class="media" alt="Speaker 2" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d3">
+                    <img class="media" alt="Speaker 3" src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d4">
+                    <img class="media" alt="Speaker 4" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d5">
+                    <img class="media" alt="Speaker 5" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+            </div>
+        </div>
+
+        <div class="poster">
+            <div class="diamond-grid">
+                <figure class="diamond d6">
+                    <img class="media" alt="Speaker 6" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d7">
+                    <img class="media" alt="Speaker 7" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d8">
+                    <img class="media" alt="Speaker 8" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d9">
+                    <img class="media" alt="Speaker 9" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+                <figure class="diamond d10">
+                    <img class="media" alt="Speaker 10" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop"/>
+                </figure>
+            </div>
+        </div>
+            <!-- Tags for each -->
+            <!-- <div class="tag t1"><strong>Martin</strong> – Product Designer</div>
+            <div class="tag t2"><strong>Seojun</strong> – Creative Director</div>
+            <div class="tag t3"><strong>Jae</strong> – Tech Entrepreneur</div>
+            <div class="tag t4"><strong>Alice</strong> – Special Speaker</div>
+            <div class="tag t5"><strong>David</strong> – UX Researcher</div>
+            <div class="tag t6"><strong>Sophia</strong> – Brand Strategist</div>
+            <div class="tag t7"><strong>Leo</strong> – Startup Founder</div>
+            <div class="tag t8"><strong>Hana</strong> – Innovation Lead</div>
+            <div class="tag t9"><strong>Kai</strong> – Marketing Guru</div>
+            <div class="tag t10"><strong>Emma</strong> – Business Analyst</div> -->
+
+            <!-- Big slanted title -->
+            <!-- <div class="big-title">
+                <h1 class="kr">현대카드 <span style="font-weight:700">Super Talk 02</span></h1>
+                <div class="sub">Breaking the Trend, Making the Trend</div>
+            </div> -->
+
+        
+</div>
+
+
+
+
+    <!-- Footer Section Begin -->
+    <footer class="footer set-bg" data-setbg="{% static 'img/footer-bg.jpg' %}">
+        <div class="container">
+          
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__logo">
+                            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                        </div>
+                        <p> PO Box: 2143, PC: 113 AlKhuwair ,<br /> Muscat. Sultanate of Oman.</p>
+                     
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Find Us</h6>
+                           <p> 4th Floor, Al Madina Business Centre Muscat Grand Mall, Alkhuwair Sultanate of Oman</p>
+                    </div>
+                </div>
+              
+                 <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__widget">
+                            <h6>Stay Connected</h6>
+                        
+                        </div>
+                     
+                        <div class="footer__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__address">
+                        <h6>Get In Touch</h6>
+                        <ul>
+                            <li> E-mail: admin@maonahconsultants.com</li>
+                            <li>Phone: +968 92195532</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 text-center mb-2">
+                        <div class="copyright__text">
+                        <p>Copyright © 
+                            
+                            2025 Maonah EC. All rights reserved.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer Section End -->
+
+
+
+
+
+ <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- jQuery Mousewheel plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+
+    <!-- Js Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<!-- Js Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Js Plugins -->
+<!-- <script src="{% static 'js/jquery-3.3.1.min.js' %}"></script> -->
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+<script src="{% static 'js/header.js' %}"></script>
+<script src="{% static 'js/backtoup.js' %}"></script>
+
+
+<script>
+    document.getElementById("toggle-team").addEventListener("click", function () {
+        const hiddenTeam = document.querySelectorAll(".team__item.hidden");
+        const btn = this;
+
+        if (btn.textContent === "View All") {
+            hiddenTeam.forEach(item => item.classList.add("show"));
+            btn.textContent = "Show Less";
+        } else {
+            hiddenTeam.forEach(item => item.classList.remove("show"));
+            btn.textContent = "View All";
+        }
+    });
+</script>
+    
+    <script>
+        $('.sd').click(function(){
+            $('.hero, .content').addClass('scrolled');
+        });
+
+        $('.hero').mousewheel(function(e){
+            if( e.deltaY < 0 ){
+                $('.hero, .content').addClass('scrolled');
+                return false;
+            }
+        });
+        $(window).mousewheel(function(e){
+            if( $('.hero.scrolled').length ){
+                if( $(window).scrollTop() == 0 && e.deltaY > 0 ){
+                    $('.hero, .content').removeClass('scrolled');
+                }
+            }
+        });
+    </script>
+    
+
+</script>
+
+</body>
+
+</html>

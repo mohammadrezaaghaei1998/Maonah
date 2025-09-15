@@ -1,0 +1,362 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | About Us</title>
+    <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+     <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+    
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/aboutus.css' %}" type="text/css">
+
+</head>
+
+<body>
+      <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+    <!-- Page Preloder -->
+    <!-- <div id="preloder">
+        <div class="loader"></div>
+    </div> -->
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li class="active"><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+
+
+
+
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* prevent unwanted scrollbars */
+}
+
+.container {
+        position: fixed;
+        top: -10px;
+        left: 0;
+        width: 105vh;
+        height: calc(100vw);
+        overflow: scroll;
+        transform: rotate(-90deg);
+        transform-origin: center calc(50vh);
+        overflow-x: hidden;
+}
+@media (min-width: 575px) and (max-width: 770px) {
+    .container {
+         left: 27% !important;
+    }
+
+ 
+}
+@media (min-width:770px) and (max-width: 988px) {
+    .container {
+         left: 7%;
+    }
+
+ 
+}
+
+@media (min-width:992px)  {
+    .container {
+         left: -2%;
+          height: calc(100vw);
+    }
+
+ 
+}
+
+
+/* @media (min-width:576px) and (max-width: 769px)  {
+    .container {
+         left: 36px;
+    }
+
+ 
+} */
+
+.child {
+    margin: 11em auto;
+    width: 800px;
+    height: 910px;
+    transform: rotate(90deg);
+    overflow: hidden !important;    
+}
+
+
+
+
+@media (min-width: 575px) and (max-width: 767px) {
+
+    .container {
+        width: 300vh;          
+        height: 100vw;       
+        left: 0;               
+        top: 0;
+        overflow-x: hidden;    
+        overflow-y: scroll;   
+        background-color: red;
+    }
+
+    .child {
+        width: 100%;            
+        max-width: 600px;       
+        margin: 4em auto;     
+    }
+
+    .child img {
+        width: 30%;            
+        height: auto;         
+        max-height: 400px;      
+        display: block;
+        margin-top: 140px;
+        object-fit: cover;
+    }
+      .second-img img {
+        width: 30%;            
+        height: auto;         
+        max-height: 600px;      
+        display: block;
+        margin-bottom: -100px;
+        object-fit: cover;
+    }
+
+    .child h1, .child h6, .child p {
+        padding-left: 10px;     
+        padding-right: 10px;
+    }
+}
+
+
+
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .container {
+        width: 100vh;           
+        height: 100vw;         
+        left: 0 !important;     
+        top: 0;
+        overflow-x: hidden;    
+        overflow-y: scroll;   
+    }
+
+    .child {
+        width: 80%;             
+        max-width: 700px;      
+        margin: 6em auto;      
+    }
+
+    .child img {
+        width: 100%;            
+        height: auto;         
+    }
+}
+.first-image img {
+    height:810px;
+    width: 800px;
+    display: block;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+
+}
+.second-image img{
+    height:910px;
+    width: 800px;
+    display: block;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    
+}
+.third-image img{
+    height:410px;
+    width: 800px;
+    display: block;
+    border-radius: 40px;
+    margin-bottom: 40px;
+    
+}
+
+.child h1 {
+    margin-top: 0; 
+    padding-left: 100px;
+}
+
+.child h6 {
+    margin-bottom: 0;
+    line-height: 1.5;
+    padding-left: 100px;
+    
+}
+.p-text{
+    font-weight: bold;
+}
+
+ 
+</style>
+
+
+
+
+
+
+
+<div class="container">
+ 
+  <div class="content-wrapper">
+  
+    <div class="child" style=" height: 400px; display: flex;flex-direction: column;justify-content: space-between; align-items: start; ">
+      <h1 >About <br> MAONAH</h1>
+      <h6>From architectural <br>innovation to  interior and exterior excellence, <br> we craft sustainable spaces that redefine living.</h6>
+     
+    </div>
+
+    <div class="child first-image">
+      <img  src="{% static 'img/project/1.jpg' %}" alt="">
+         <h2 >About MAONAH</h2>
+    </div>
+
+    <div class="child p-5" style=" height: 400px; display: flex;flex-direction: column;justify-content: space-between; align-items: start;">
+      <h2>Crafting Dreams with Sustainable Precision</h2>
+      <p  class="p-text mt-4 p-4" style="background-color: #E47866; color: white; border-radius: 30px;">Our process begins with understanding your vision. We blend innovative design,<br> eco-conscious practices, and expert collaboration  to shape <br> spaces that exceed expectations, all while minimizing our ecological footprint.</p>
+       
+    </div>
+    <div>
+        <p style="border-bottom: 1px solid #E47866; padding-left: 10px; color: #E47866;"><strong>MAONAH EC</strong></p>
+    </div>
+    <div class="child second-image" style="margin: 0;">
+        <img  src="{% static 'img/project/2.jpg' %}" alt="">
+    </div>
+
+
+    <div class="child" style=" height: 400px; display: flex;flex-direction: column;justify-content: space-between; align-items: start; ">
+        <h6>From architectural <br>innovation to  interior and exterior excellence, <br> we craft sustainable spaces that redefine living.</h6>
+        <h1 >About <br> MAONAH</h1>
+    </div>
+
+
+    <div class="child third-image" style="margin: 0;  
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: end; 
+    padding-top: 100px;">
+     <img  src="{% static 'img/project/2.jpg' %}" alt="">
+         <h5>From architectural <br>innovation to  interior and exterior excellence, <br> we craft sustainable spaces that redefine living.</h5>
+       
+    </div>
+
+  </div>
+  
+</div>
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Js Plugins -->
+<script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- jQuery Mousewheel plugin -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+<script src="{% static 'js/main.js' %}"></script>
+<script src="{% static 'js/header.js' %}"></script>
+<script src="{% static 'js/backtoup.js' %}"></script>
+
+
+
+</body>
+
+</html>
+
+
+
+
+

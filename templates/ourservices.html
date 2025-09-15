@@ -1,0 +1,371 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | Services</title>
+    <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+
+	<link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}" type="text/css">
+	<link rel="stylesheet" href="{% static 'css/services.css' %}" type="text/css">
+
+
+
+
+	<style>
+		.section::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background-size: cover;
+			background-position: center;
+			background-image: var(--bg-img, url("{% static 'img/project/p7.png' %}"));
+			filter: brightness(0.6);
+			transition: background-image 1s ease-in-out, filter 0.4s;
+			z-index: 0;
+		}
+	</style>
+</head>
+
+<body>
+
+
+	
+
+	<a href="#" id='topBtn' class="go-top" >Back to Top</a>
+
+ 
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img  src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header" style="background-color: white !important;">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li><a href="{% url 'about' %} ">About</a></li>
+                            <!-- <li><a href="#">Pages</a>
+                                <ul class="dropdown">
+                                    <li><a href="./Project-details.html">Project Details</a></li>
+                                    <li><a href="./about.html">About</a></li>
+                                    <li><a href="./services.html">Services</a></li>
+                                    <li><a href="./blog-details.html">Blog Details</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Blog</a></li> -->
+							 <li class="active"><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+							 <li><a href="{% url 'news' %}">News</a></li>
+							 <li><a href="{% url 'careers' %}">Careers</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+
+
+	<section class="section" id="main-section">
+		<div class="cards">
+			<div class="card" style="border-right: 1px solid white; border-bottom: 1px solid white; border-radius: 0 !important;" data-img="{% static 'img/project/Project-pm1.png' %}">
+					<h3>1.Architecture</h3>
+					<p class="info"> Architecture
+						Design feasibility, Concept & 3D designs, 
+						Detailed drawings, Specifications,
+						Design validation, Tender drawings, 
+						Construction drawings
+					</p>
+			</div>
+			<div class="card" style="border-right: 1px solid white;  border-bottom: 1px solid white; border-radius: 0 !important;"  data-img="{% static 'img/project//p3.png' %}">
+				<h3>2.Contracts & Management</h3>
+				<p class="info">Project Management, Design Management, Built facility Management, Statutory approvals management, Contractual management</p>
+			</div>
+			<div class="card" style="border-right: 1px solid white; border-bottom: 1px solid white; border-radius: 0 !important;" data-img="{% static 'img/project/Project-pm3.png' %}">
+				<h3>3.Quantity Survey</h3>
+				<p class="info">Cost estimation, Quantity survey, Commercials, Prime documents, Tender evaluations, Bill of quantities</p>
+			</div>
+			<div class="card"  style="border-right: 1px solid white; border-bottom: 1px solid white; border-radius: 0 !important;" data-img="{% static 'img/project/Project-pm6.jpg' %}">
+				<h3>4.Interior Design</h3>
+				<p class="info">Concept & 3D visualization, Furniture layouts, Detailed Drawings, Specifications & samples, Mood boards, Fit-out works supervision</p>
+			</div>
+		</div>
+
+
+		<!-- <div class="discover-container">
+			<a href="#" class="discover-btn">Discover More</a>
+		</div> -->
+	</section>
+
+
+
+
+
+  	<!-- <section class="next-section" id="next-section">
+		<div class="content">
+			<h2>Next Section Content</h2>
+			<p>Here you can add more details...</p>
+		</div>
+		
+
+	</section> -->
+
+
+	<div class="container scrollable" style="max-width: 100% !important;">
+		<div class="text-panel ">
+			<div class="text-block" data-img="{% static 'img/project/s1.png' %}">
+				<div class="text-inner col-8">
+					<div class="number">5.</div>
+					<div class="info">
+						<h2>Landscape</h2>
+						<p>Soft & Hard landscape, Water bodies & pools, Playlots & Street furniture, Green wall & Indoor plants, Sculptures and Pergolas</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="text-block" data-img="{% static 'img/project/s2.png' %}">
+				<div class="text-inner">
+					<div class="number">6.</div>
+					<div class="info">
+						<h2>Lighting</h2>
+						<p>Specialized lighting design services for Indoor, Outdoor and building facade lighting works related to architecture and Interior design works</p>
+					</div>
+				</div>
+			</div>
+			<div class="text-block" data-img="{% static 'img/project/s3.png' %}">
+				<div class="text-inner">
+					<div class="number">7.</div>
+					<div class="info">
+						<h2>Support Services</h2>
+						<p>Technical & management team outsource to the Client on contract basis or Project basis. Architects of records for international clients, all statutory approval services</p>
+					</div>
+				</div>
+			</div>
+			<div class="text-block" data-img="{% static 'img/project/s4.png' %}">
+				<div class="text-inner">
+					<div class="number">8.</div>
+					<div class="info">
+						<h2>Signage</h2>
+						<p>Corporate office signage, Commercial & Retail signs, Way finding & Street signs, Road & Highway signs, Public infrastructure signs, Landscape & Building signs</p>
+					</div>
+				</div>
+			</div>
+			<div class="text-block" data-img="{% static 'img/project/s5.png' %}">
+				<div class="text-inner">
+					<div class="number">9.</div>
+					<div class="info">
+						<h2>Engineering</h2>
+						<p>Structural design, Mechanical & Electrical, Plumbing & Sanitation, IT & Networking system, Access control system, Solar & Security systems</p>
+					</div>
+				</div>
+			</div>
+			<div class="text-block" data-img="{% static 'img/project/s6.jpg' %}">
+				<div class="text-inner">
+					<div class="number">10.</div>
+					<div class="info">
+						<h2>Refurbishment</h2>
+						<p>Turnkey solutions, complete turn around of existing facilities to a brand new look, including designs, project management, quantity survey and approvalss</p>
+					</div>
+				</div>
+			</div>
+			<div class="text-block" data-img="{% static 'img/project/s7.jpg' %}">
+				<div class="text-inner">
+					<div class="number">11.</div>
+					<div class="info">
+						<h2>Design & Build</h2>
+						<p>Design & Supervision services to the turn-key construction works and Interior fit-out works in association with selected Contractors</p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="image-panel" id="imagePanel"></div>
+	</div> 
+
+
+
+	
+<!-- Js Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Js Plugins -->
+<script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+<script src="{% static 'js/header.js' %}"></script>
+<script src="{% static 'js/backtoup.js' %}"></script>
+
+
+
+
+
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+		const imagePanel = document.getElementById("imagePanel");
+		const blocks = document.querySelectorAll(".text-block");
+
+		function updateImage() {
+			if (window.innerWidth <= 768) {
+			// Mobile: set background for each text block
+			blocks.forEach((block) => {
+				block.style.backgroundImage = `url(${block.dataset.img})`;
+			});
+			imagePanel.style.display = 'none';
+			return;
+			}
+
+			// Desktop: remove background from text blocks
+			blocks.forEach((block) => {
+			block.style.backgroundImage = 'none';
+			});
+			imagePanel.style.display = 'block';
+
+			// Sticky scroll effect
+			let current = 0;
+			const triggerPoint = window.innerHeight / 2;
+			blocks.forEach((block, index) => {
+			const rect = block.getBoundingClientRect();
+			if (rect.top <= triggerPoint && rect.bottom >= triggerPoint) {
+				current = index;
+			}
+			});
+
+			imagePanel.style.backgroundImage = `url(${blocks[current].dataset.img})`;
+		}
+
+		window.addEventListener("scroll", updateImage);
+		window.addEventListener("resize", updateImage);
+
+		updateImage(); // initial call
+	});
+
+</script>
+
+<!-- 
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+	const imagePanel = document.getElementById("imagePanel");
+	const blocks = document.querySelectorAll(".text-block");
+
+	if (blocks.length > 0) {
+		imagePanel.style.backgroundImage = `url(${blocks[0].dataset.img})`;
+	}
+
+	window.addEventListener("scroll", () => {
+		let current = 0;
+		const triggerPoint = window.innerWidth <= 992 
+		? window.innerHeight * 0.25
+		: window.innerHeight / 2;
+
+		blocks.forEach((block, index) => {
+		const rect = block.getBoundingClientRect();
+		if (rect.top <= triggerPoint && rect.bottom >= triggerPoint) {
+			current = index;
+		}
+		});
+
+		imagePanel.style.backgroundImage = `url(${blocks[current].dataset.img})`;
+	});
+	});
+</script> -->
+
+  
+
+
+
+
+
+  	<script>
+		const section = document.querySelector(".section");
+			const cards = document.querySelectorAll(".card");
+
+			cards.forEach(card => {
+			card.addEventListener("mouseenter", () => {
+				const img = card.getAttribute("data-img");
+				section.style.setProperty("--bg-img", `url(${img})`);
+			});
+
+			card.addEventListener("mouseleave", () => {
+				section.style.setProperty("--bg-img", `url('{% static 'img/project/p8.png' %}')`);
+			});
+			});
+
+			</script>
+			<script>
+				const discoverBtn = document.querySelector(".discover-btn");
+			const nextSection = document.querySelector("#next-section");
+
+			discoverBtn.addEventListener("click", (e) => {
+			e.preventDefault();
+			nextSection.scrollIntoView({ behavior: "smooth" });
+		});
+	</script>
+
+	<!-- <script>
+		window.addEventListener("scroll", () => {
+	const scrolled = window.scrollY;
+	const parallax = document.querySelector("#next-section");
+	parallax.style.backgroundPositionY = `${scrolled * 0.3}px`;
+	}); 
+
+	</script> -->
+
+
+</body>
+</html>

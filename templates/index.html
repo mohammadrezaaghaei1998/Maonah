@@ -1,0 +1,1193 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC</title>
+     <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+  
+  <style>
+    body {
+      margin: 0;
+      /* background: linear-gradient(180deg, #2b2d2f 0%, #2b2d2f 100%) !important; */
+    
+    }
+
+        .modal-backdrop.show {
+            opacity: .5;
+        }
+
+
+        .modal-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            width: 100vw;
+            height: 100vh;
+            background-color: #000;
+        }
+
+
+     #loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .building {
+            display: flex;
+            gap: 5px;
+        }
+
+        .block {
+            width: 30px;
+            height: 0;
+            background: #E47866;
+            animation: build 1s ease-in-out forwards;
+        }
+
+        .block:nth-child(1) { animation-delay: 0.2s; }
+        .block:nth-child(2) { animation-delay: 0.4s; }
+        .block:nth-child(3) { animation-delay: 0.6s; }
+        .block:nth-child(4) { animation-delay: 0.8s; }
+        .block:nth-child(5) { animation-delay: 1s; }
+
+            @keyframes build {
+            to {
+                height: 80px;
+            }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            font-family: "Josefin Sans", sans-serif;
+            font-size: 1.2rem;
+            color: #333;
+            letter-spacing: 2px;
+        }
+
+
+
+
+
+
+
+    .main-wrapper {
+      width: 100%;
+      height: 100vh;
+      background: #fff;
+      padding: 40px 10px;
+      display: flex;
+      flex-direction: column;
+    }
+
+ 
+
+    /* Content layout */
+    .content-ind {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Left Column */
+    .left-col {
+      flex: 1; 
+     display: flex;
+      flex-direction: column; 
+      justify-content: center;
+    
+    }
+    .lab-title {
+      font-size: 72px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      font-family: Poppins;
+       
+    }
+    .lab-title h2{
+      font-size: 32px;
+      
+      
+    }
+    .rotated-num {
+      font-size: 40px;
+      font-weight: bold;
+      transform: rotate(-90deg);
+      margin-bottom: 120px;
+    }
+    .info-text {
+      font-size: 12px;
+      color: #444;
+      margin-bottom: 12px;
+      max-width: 280px;
+    }
+
+    /* Right Column */
+    .right-col {
+      flex: 1;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      position: relative;
+    }
+    .bg-block {
+      position: absolute;
+      right: 0;
+      /* top: 0; */
+      width: 110%;
+      height: 40%;
+      background: #E47866;
+      z-index: 1;
+    }
+    .right-col img {
+        width: 100%;           
+        height: auto;          
+        max-width: 100%;         
+        object-fit: contain;     
+        z-index: 2;
+        filter: grayscale(100%);
+    }
+    .vertical-label {
+      position: absolute;
+      right: -50px;
+      top: 50%;
+      transform: rotate(90deg) translateY(-50%);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      z-index: 3;
+    }
+    .vertical-label1 {
+      position: absolute;
+      right: -15px;
+      top: 60%;
+      transform: rotate(90deg) translateY(-50%);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      z-index: 3;
+    }
+    .col-top p{
+        margin: 30px;
+        font-size: 15px;
+        color: rgb(187, 187, 187);
+    }
+
+
+/* Bottom-right stylish design */
+    .bottom-design {
+        position: absolute;
+        bottom: 30px;
+        right: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        z-index: 5;
+    }
+    .bottom-design span {
+        width: 80px;
+        height: 3px;
+        background: #333;
+        border-radius: 2px;
+        opacity: 0.8;
+        transition: 0.3s;
+    }
+    .bottom-design span:nth-child(2) {
+        width: 60px;
+        background: #E47866; /* accent color */
+    }
+    .bottom-design span:nth-child(3) {
+        width: 40px;
+    }
+    .bottom-design span:hover {
+        opacity: 1;
+        transform: scaleX(1.1);
+    }
+
+
+    .bottom-design-left {
+        position: absolute;
+        bottom: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        z-index: 5;
+    }
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .content-ind {
+        flex-direction: column;
+        text-align: center;
+      }
+      .lab-title {
+        font-size: 48px;
+      }
+      .rotated-num {
+        transform: rotate(0);
+        margin-bottom: 20px;
+      }
+      .bg-block {
+        width: 100%;
+        height: 50%;
+        top: auto;
+        bottom: 0;
+      }
+    
+      .vertical-label {
+        right: -40px;
+        font-size: 10px;
+      }
+      .d-sm-n{
+        display: none;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .content-ind {
+        flex-direction: column;
+        text-align: center;
+      }
+      .lab-title {
+        font-size: 48px;
+      }
+      .rotated-num {
+        transform: rotate(0);
+        margin-bottom: 20px;
+      }
+      .bg-block {
+        width: 100%;
+        height: 50%;
+        top: auto;
+        bottom: 0;
+      }
+    
+      .vertical-label {
+        right: -40px;
+        font-size: 10px;
+      }
+      .d-sm-n{
+        display: none;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+
+
+    <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+
+
+    <div id="loader">
+        <div class="building">
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+        </div>
+        <p class="loading-text">Designing your experience...</p>
+    </div>
+
+ 
+    <!-- Page Preloder -->
+    <!-- <div id="preloder">
+        <div class="loader"></div>
+    </div> -->
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img  src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                       <ul>
+                            <li  class="active"><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                             <li><a href="{% url 'news' %}">News</a></li>
+                             <li><a href="{% url 'careers' %}">Careers</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+
+
+
+
+
+
+        <div class="main-wrapper hero">
+            <div class="content-ind">
+            
+                <div class="left-col p-5">
+                    <div class="lab-title">Maonah. <h2>Engineering Consultancy</h2></div>
+                    <div class="lab-title text-center"> <h2> معونة للاستشارات الهندسية </h2></div>
+                    <div class="info-text d-sm-n">
+                        Interior Design
+                    </div>
+                    <div class="info-text d-sm-n">
+                        Refurbishment
+                    </div>
+                    <div class="info-text d-sm-n">
+                        Landscape 
+                    </div>
+
+                </div>
+                <div class="d-sm-n" style="position: relative; top: -300px; padding-right: 10px;">Engineering </div>
+                <div class="d-sm-n" style="position: relative; top: -300px; ">| </div>
+                <div class="d-sm-n" style="position: relative; top: -300px; padding-left: 10px;">Architecture</div>
+            
+                <div class="right-col">
+                    
+                    <div class="bg-block"></div>
+                    <img src="{% static 'img/index1.png' %}" alt="Villa Sketch">
+                    <div class="vertical-label d-sm-n">
+                        Facility Management
+                    </div>
+                    <div class="vertical-label1 d-sm-n">
+                    Quantity Survey
+                    </div>
+                </div>
+            </div>
+                
+            <div class="bottom-design d-sm-n">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="bottom-center d-sm-n">Project Management</div>
+                
+
+            
+
+            <div class="bottom-left blog__sidebar__social ">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-linkedin"></i></a>
+            </div>
+
+        </div>
+    
+
+
+
+    
+
+
+<!-- 
+ <style>
+
+    .case-study {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: row;
+    }
+    .sidebar {
+      width: 120px;
+      background: #E47866;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 0;
+      border-right: 1px solid #eee;
+      font-weight: bold;
+    }
+  
+    .about-det {
+        flex: 1;
+        padding: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background-image: url("{% static 'img/about-1.jpg' %}");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+        z-index: 1;
+    }
+
+    .about-det::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: inherit;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        filter: blur(12px); 
+        z-index: -1;
+    }
+
+    .about-det h4 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      letter-spacing: 1px;
+    }
+    .about-det .nav-links {
+      margin-top: 2rem;
+    }
+    .project-details {
+      width: 500px;
+      background: #11111146;
+      color: #fff;
+      padding: 3rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .project-details h6 {
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      opacity: 0.7;
+    }
+    .project-details ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 2rem;
+    }
+    .project-details ul li {
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+    .project-details a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      margin-bottom: 2rem;
+    }
+    .project-images img {
+      width: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .project-images {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 991px) {
+      .case-study {
+        flex-direction: column;
+      }
+      .sidebar {
+        flex-direction: row;
+        width: 100%;
+        height: 60px;
+        border-right: none;
+        border-bottom: 1px solid #eee;
+      }
+      .project-details {
+        width: 100%;
+        margin-top: 2rem;
+      }
+    }
+  </style>
+
+
+<div class="case-study">
+    <div class="sidebar">
+        <span>About Us</span>
+        
+    </div>
+
+    <div class="about-det">
+            <p class="text-uppercase text-muted">Case Study</p>
+            <h4> A First Grade, Engineering Consultancy SME (Riyada) firm with a 
+                team of qualified Architects, Engineers, Project Managers, 
+                Interior Designers, Quantity Surveyors, MEP Engineers, 
+                Construction Managers, Technicians and Admins…. 
+                Managing various projects with Government organizations, 
+                Corporate firm, Retails, Individuals etc.
+            </h4>
+            <h4>
+                 well experienced in 
+                Hospitality, Commercial, Residential, Master planning, Industrial, 
+                Interiors, 
+                Mixed-use developments, Design/Build works, 
+                Refurbishments projects  and Architects of record works etc
+            </h4>
+            <div class="nav-links">
+                
+                <p>First Grade Engineering Consultancy firm.</p>
+                <p> Small & Medium Enterprise (Riyada)</p>
+                <p>Regional experienced professionals.</p>
+                <p> Expertise in multidisciplinary projects.</p>
+                <p> Flexible & Competitive in cost.</p>
+                
+                
+            </div>
+            <p class="mt-5">01 / 04</p>
+    </div>
+
+
+    <div class="project-details">
+        <div>
+            <h6>Project Details</h6>
+            <ul>
+                <li>New York</li>
+                <li>2018</li>
+                <li>Exterior & Interior</li>
+            </ul>
+            <a href="#">See Case Study</a>
+        </div>
+        <div class="project-images mt-3">
+            <img src="https://picsum.photos/200/200?1" alt="">
+        </div>
+        <div class="project-images mt-3">
+            <img src="https://picsum.photos/200/200?2" alt="">
+        </div>
+    </div>
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+  <style>
+ 
+
+    .sidebar {
+      width: 220px;
+      background: transparent;
+      padding: 2rem 1rem;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 10;
+    }
+
+    .sidebar h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 2rem;
+    }
+
+    .sidebar ul li {
+      margin: 1rem 0;
+    }
+
+    .sidebar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .sidebar ul li a:hover {
+      color: #e47866;
+    }
+
+    .sections {
+      margin-left: 220px;
+      display: flex;
+      height: 100vh;
+    }
+
+    .section {
+      flex: 1;
+      position: relative;
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      transition: transform 0.5s;
+    }
+
+    .section img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(70%) brightness(0.8);
+      transition: filter 0.5s, transform 0.5s;
+    }
+
+    .section:hover img {
+      filter: grayscale(0%) brightness(1);
+      transform: scale(1.1);
+    }
+
+    .section-content {
+      position: absolute;
+      bottom: 20px;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 6px;
+    }
+
+    .section-content h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .section-content p {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 991px) {
+      .sections {
+        flex-direction: column;
+        margin-left: 0;
+      }
+      .section {
+        clip-path: none;
+        height: 50vh;
+      }
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        text-align: center;
+      }
+    }
+  </style>
+
+
+  <div class="sidebar">
+    <h1>Luiz<br>Argenta</h1>
+    <ul>
+      <li><a href="#">LUZ ARGENTA</a></li>
+      <li><a href="#">CONCEITO</a></li>
+      <li><a href="#">ESPUMANTES</a></li>
+      <li><a href="#">VINHOS</a></li>
+      <li><a href="#">ONDE ENCONTRAR</a></li>
+      <li><a href="#">BOUTIQUE VIRTUAL</a></li>
+    </ul>
+  </div>
+
+  <div class="sections">
+    <div class="section">
+      <img src="{% static 'img/about-1.jpg' %}" alt="Luiz Argenta">
+      <div class="section-content">
+        <h3>LUZ ARGENTA</h3>
+        <p>Qualidade e diferenciação em cada detalhe.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <img src="{% static 'img/about-2.jpg' %}" alt="Conceito">
+      <div class="section-content">
+        <h3>CONCEITO</h3>
+        <p>Conceito da marca, DNA e processo de fabricação.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <img src="https://picsum.photos/id/300/800/1200" alt="Boutique">
+      <div class="section-content">
+        <h3>BOUTIQUE</h3>
+        <p>Compre aqui os produtos Luiz Argenta.</p>
+      </div>
+    </div>
+  </div> -->
+
+
+
+
+    <section class="project mb-5 content" >
+        <div class="container-fluid ">
+            <div class="row">
+                <div class="col-lg-12 text-center mt-5">
+                    <div class="section-title mt-5 ">
+                        <span>Our works</span>
+                        <h2>Latest projects</h2>
+                    </div>
+                </div>
+            </div>
+            <!-- Project Grid -->
+            <div class="row project__slider owl-carousel">
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p1.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>RESIDENTIAL & COMMERCIAL</h5>
+                            <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project1" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p2.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Exterior</span>
+                            <h5>THE NATIONAL MUSEUM</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project2" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p3.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p5.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p6.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p7.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p8.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p4.png' %}">
+                        <div class="project__slider__item__hover">
+                            <span>Interior & Exterior</span>
+                            <h5>FOUR-STAR HOTEL, SUR</h5>
+                            <div class="team__btn text-center mt-2">
+                            <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </section>
+    <!-- Modal -->
+        <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true" style="z-index: 999 !important;">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitle">Project Title</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="modalCarousel" class="owl-carousel owl-theme mb-3"></div>
+
+                        <div class="col-lg-12 mt-3">
+                            <p><strong>Client:</strong> <span id="modalClient"></span></p>
+                            <p><strong>Year:</strong> <span id="modalYear"></span></p>
+                            <p><strong>Description:</strong> <span id="modalDesc"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="projectsData" style="display: none;">
+            <div id="project1" data-title="RESIDENTIAL & COMMERCIAL" data-client="Residental & Commercial" data-year="2022" data-desc="Redevelopment of existing market street  to a modern, vibrant 
+                                                                                                                                        landmark gathering 
+                                                                                                                                        space for the community 
+                                                                                                                                        providing a platform for local 
+                                                                                                                                        businesses as well a must visit 
+                                                                                                                                        place in the region."></div>
+
+            <div id="project2" data-title="THE NATIONAL MUSEUM" data-client="THE NATIONAL MUSEUM" data-year="2021" data-desc="Consultancy services related to 
+                                                                                                                                        feasibility study, design new 
+                                                                                                                                        additional facilities for the 
+                                                                                                                                        purpose of museum artefacts 
+                                                                                                                                        along with other break-out 
+                                                                                                                                        spaces for the staff within the 
+                                                                                                                                        existing building." ></div>
+
+            <div id="project3" data-title="FOUR-STAR HOTEL, SUR" data-client="FOUR-STAR HOTEL, SUR" data-year="2023" data-desc="A brand new 120 keys, beach 
+                                                                                                                                        front four-star hotel located at 
+                                                                                                                                        Sur, Sultanate of Oman with all 
+                                                                                                                                        amenities such as swimming 
+                                                                                                                                        pool, ball room, multi-cuisine 
+                                                                                                                                        restaurants, gym, SPA and 
+                                                                                                                                        landscape…"></div>
+        </div>
+
+
+
+
+
+    <!-- Footer Section Begin -->
+    <footer class="footer set-bg" data-setbg="{% static 'img/footer-bg.jpg' %}">
+        <div class="container">
+          
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__logo">
+                            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                        </div>
+                        <p> PO Box: 2143, PC: 113 AlKhuwair ,<br /> Muscat. Sultanate of Oman.</p>
+                     
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Find Us</h6>
+                           <p> 4th Floor, Al Madina Business Centre Muscat Grand Mall, Alkhuwair Sultanate of Oman</p>
+                    </div>
+                </div>
+              
+                 <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__widget">
+                            <h6>Stay Connected</h6>
+                        
+                        </div>
+                     
+                        <div class="footer__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__address">
+                        <h6>Get In Touch</h6>
+                        <ul>
+                            <li> E-mail: admin@maonahconsultants.com</li>
+                            <li>Phone: +968 92195532</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 text-center mb-2">
+                        <div class="copyright__text">
+                        <p>Copyright © 
+                            
+                            2025 Maonah EC. All rights reserved.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer Section End -->
+
+
+
+
+
+
+
+
+<style>
+    /* Bottom right (your existing design) */
+.bottom-design {
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 5;
+}
+.bottom-design span {
+    width: 80px;
+    height: 3px;
+    background: #333;
+    border-radius: 2px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+.bottom-design span:nth-child(2) {
+    width: 60px;
+    background: #E47866;
+}
+.bottom-design span:nth-child(3) {
+    width: 40px;
+}
+.bottom-design span:hover {
+    opacity: 1;
+    transform: scaleX(1.1);
+}
+
+/* Bottom center */
+.bottom-center {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    z-index: 5;
+}
+
+/* Bottom left (social icons) */
+.bottom-left {
+    position: absolute;
+    bottom:-20px;
+    left: 40px;
+    display: flex;
+    gap: 12px;
+    z-index: 5;
+}
+.bottom-left a {
+    color: #333;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+.bottom-left a:hover {
+    color: #E47866;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .d-sm-n {
+        display: none !important;
+    }
+}
+
+</style>
+
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- jQuery Mousewheel plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+
+    <!-- Js Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Js Plugins -->
+    <!-- <script src="{% static 'js/jquery-3.3.1.min.js' %}"></script> -->
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/jquery.slicknav.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/slick.min.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/header.js' %}"></script>
+    <script src="{% static 'js/backtoup.js' %}"></script>
+
+
+    <script>
+        document.getElementById("toggle-services").addEventListener("click", function () {
+            const hiddenServices = document.querySelectorAll(".services__item.hidden");
+            const btn = this;
+
+            if (btn.textContent === "View All") {
+                hiddenServices.forEach(item => item.classList.add("show"));
+                btn.textContent = "Show Less";
+            } else {
+                hiddenServices.forEach(item => item.classList.remove("show"));
+                btn.textContent = "View All";
+            }
+        });
+
+
+    </script>
+
+
+
+    <script>
+        const projectModalEl = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalClient = document.getElementById('modalClient');
+        const modalYear = document.getElementById('modalYear');
+        const modalDesc = document.getElementById('modalDesc');
+        const modalCarousel = document.getElementById('modalCarousel');
+
+        projectModalEl.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            const projectId = button.getAttribute('data-project');
+            const project = document.getElementById(projectId);
+
+            // Remove hover class from the clicked item
+            const clickedItem = button.closest('.project__slider__item');
+            clickedItem.classList.remove('hovered');
+
+            // Update modal text & carousel
+            modalTitle.textContent = project.dataset.title;
+            modalClient.textContent = project.dataset.client;
+            modalYear.textContent = project.dataset.year;
+            modalDesc.textContent = project.dataset.desc;
+
+            const images = project.dataset.images.split(',');
+            modalCarousel.innerHTML = '';
+            images.forEach(img => {
+                const item = document.createElement('div');
+                item.className = 'item';
+                item.innerHTML = `<img src="{% static '${img}' %}" class="w-100" />`;
+                modalCarousel.appendChild(item);
+            });
+
+            $(modalCarousel).trigger('destroy.owl.carousel');
+            $(modalCarousel).owlCarousel({
+                items: 3,
+                margin: 10,
+                loop: true,
+                nav: true,
+                dots: true
+            });
+            
+        });
+
+
+    </script>
+
+
+
+    <script>
+        window.addEventListener("load", () => {
+            const loader = document.getElementById("loader");
+            const content = document.getElementById("content");
+
+            setTimeout(() => {
+            loader.style.opacity = "0";
+            loader.style.transition = "opacity 0.8s ease";
+            setTimeout(() => {
+                loader.style.display = "none";
+                content.style.display = "block";
+            }, 800);
+            }, 2000);
+        });
+    </script>
+
+
+
+</body>
+
+</html>

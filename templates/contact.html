@@ -1,0 +1,357 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | Contact Us</title>
+
+    <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+    <style>
+        body{
+            font-family: 'josefin sans';
+            font-size: 15px;
+        }
+
+        .contact-sidebar {
+            background-color: #E47866 !important;
+            /* position: fixed; */
+            /* top: 0;
+            right: -100%;
+            width: 400px; 
+            height: 100%; */
+            background: #fff;
+            box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+            padding: 30px;
+            transition: right 0.4s ease;
+            /* z-index: 9999; */
+            /* overflow-y: auto; */
+        }
+
+        @media (min-width: 768px) {
+            .contact-sidebar {
+                width: 600px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .contact-sidebar {
+                width: 800px;
+            }
+        }
+
+        .contact-sidebar.active {
+            right: 0;
+        }
+
+        .contact-sidebar .close-btn {
+            font-size: 28px;
+            cursor: pointer;
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            color: #333;
+        }
+
+
+      
+    </style>
+
+
+</head>
+
+<body>
+     <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+ 
+     <!-- <header class="header  set-bg" data-setbg="{% static 'img/little-header.jpg' %}"> -->
+    <header class="header  set-bg">
+
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                             <li><a href="{% url 'news' %}">News</a></li>
+                             <li><a href="{% url 'careers' %}">Careers</a></li>
+                            <li class="active"><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+    <!-- Contact Section Begin -->
+<section class="p-4 contact spad" style=" background-image: url('{% static "img/map.png" %}');">
+
+
+
+    <div class="row justify-content-center" style="margin-top:120px;">
+        <div class="col-lg-6 mt-5 d-flex justify-content-center align-items-center">
+            <div id="contactSidebar" class="contact-sidebar">
+                <div class="sidebar-content">
+                    <!-- <span class="close-btn">&times;</span> -->
+                    <div class="contact__form__text text-center mb-5 mt-5">
+                        <div class="section-title">
+                            <h1 class="text-white" style="letter-spacing: 2px;">Need Any Further Help?</h1>
+                        </div>
+                    </div>
+                    <div class="contact__form">
+                    <form action="#">
+                        <div class="row">
+                        <div class="col-lg-12 col-md-6 col-sm-6">
+                            <input type="text" placeholder="Name">
+                        </div>
+                        <div class="col-lg-12 col-md-6 col-sm-6">
+                            <input type="text" placeholder="Email">
+                        </div>
+                        <div class="col-lg-12">
+                            <textarea placeholder="Message"></textarea>
+                            <button type="submit" class="site-btn">Send Message</button>
+                        </div>
+                        </div>
+                    </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+   
+
+        <div class="col-lg-6 mt-5">
+
+        
+
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="contact__text">
+                            <div class="section-title">
+                                 <h2 class="header-t" style="color:#E47866; margin:0;" >Let's Talk About Your Next Design!</h2>
+                            </div>
+                            <p>A First Grade, Engineering Consultancy SME (Riyada) firm with a 
+                                team of qualified Architects, Engineers, Project Managers, 
+                                Interior Designers, Quantity Surveyors, MEP Engineers, 
+                                Construction Managers, Technicians and Admins….
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12 col-md-6 col-sm-6">
+                        <div class="contact__widget__item">
+                            <div class="contact__widget__item__icon">
+                                <img src="{% static 'img/contact/ci-1.png' %}" alt="">
+                            </div>
+                            <div class="contact__widget__item__text">
+                                <h5>Phone Number</h5>
+                                <span> +968 92195532</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 col-md-6 col-sm-6">
+                        <div class="contact__widget__item">
+                            <div class="contact__widget__item__icon">
+                                <img src="{% static 'img/contact/ci-2.png' %}" alt="">
+                            </div>
+                            <div class="contact__widget__item__text">
+                                <h5>Email Address</h5>
+                                <span>admin@maonahconsultants.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-12 col-md-6 col-sm-6">
+                        <div class="contact__widget__item ">
+                            <div class="contact__widget__item__icon">
+                                <img src="{% static 'img/contact/ci-3.png' %}" alt="">
+                            </div>
+                            <div class="contact__widget__item__text">
+                                <h5>Office Location</h5>
+                                <span>  4th Floor, Al Madina Business Centre 
+                                        Muscat Grand Mall, Alkhuwair 
+                                        Sultanate of Oman.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                <div class="row justify-content-end mb-5 p-5">
+                        <a href="https://maps.app.goo.gl/DbBBSx1DbJxUoPGv5" class="primary-btn show-map-btn" style="color:black; white-space:nowrap;">
+                    SHOW MAP
+                    </a>
+                </div>
+            </div>
+            <!-- <div class="col-lg-6 map-container">
+                <img src="{% static 'img/map.png' %}" alt="Map" class="map-img">
+
+            
+            </div> -->
+        </div>
+
+    </div>
+       
+    </section>
+  
+
+
+    <!-- Sidebar Contact Form -->
+        
+
+
+    <!-- Contact Section End -->
+
+    <!-- Footer Section Begin -->
+     <footer class="footer set-bg" data-setbg="{% static 'img/footer-bg.jpg' %}">
+        <div class="container">
+          
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__logo">
+                            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                        </div>
+                        <p> PO Box: 2143, PC: 113 AlKhuwair ,<br /> Muscat. Sultanate of Oman.</p>
+                     
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Find Us</h6>
+                           <p> 4th Floor, Al Madina Business Centre Muscat Grand Mall, Alkhuwair Sultanate of Oman</p>
+                    </div>
+                </div>
+              
+                 <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__widget">
+                            <h6>Stay Connected</h6>
+                        
+                        </div>
+                     
+                        <div class="footer__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__address">
+                        <h6>Get In Touch</h6>
+                        <ul>
+                            <li> E-mail: admin@maonahconsultants.com</li>
+                            <li>Phone: +968 92195532</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 text-center mb-2">
+                        <div class="copyright__text">
+                        <p>Copyright © 
+                            
+                            2025 Maonah EC. All rights reserved.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer> 
+<!-- Footer Section End -->
+
+
+<!-- Js Plugins -->
+<script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+<script src="{% static 'js/header.js' %}"></script>
+<script src="{% static 'js/backtoup.js' %}"></script>
+
+
+
+
+
+
+
+<script>
+    document.querySelector(".open-form").addEventListener("click", function(e) {
+        e.preventDefault();
+        document.getElementById("contactSidebar").classList.add("active");
+        });
+
+        document.querySelector(".close-btn").addEventListener("click", function() {
+        document.getElementById("contactSidebar").classList.remove("active");
+    });
+</script>
+</body>
+
+</html>

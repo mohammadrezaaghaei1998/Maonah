@@ -1,0 +1,765 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | About Us</title>
+     <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+ <link rel="stylesheet" href="{% static 'css/aboutus.css' %}" type="text/css">
+ 
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500&display=swap');
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; 
+    font-family: 'josefin sans';
+    
+  }
+
+
+
+    .container {
+        display: flex;
+        height: 100vh;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scroll-snap-type: x mandatory; 
+    }
+    
+    /* section {
+        display: flex;
+        min-width: 700px;
+        max-width: 300px;
+        height: 100vh;
+        padding-left: 2rem;
+        flex-shrink: 0;
+        align-items: flex-start; 
+        justify-content: flex-start;
+    } */
+
+
+
+    section {
+        flex: 0 0 100vw; 
+         min-width: 700px;
+        max-width: 300px;
+        height: 100vh;
+        scroll-snap-align: start; 
+        /* display: flex; */
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+
+
+
+
+
+    section:nth-child(even) .image {
+        align-self: flex-end; 
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+
+    section:nth-child(odd) .image {
+        align-self: flex-start;
+       
+       
+    }
+    .text-1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 100px;
+        height: 100%; 
+    }
+
+    .text-1 .impact-header {
+        margin-top: auto; 
+    }
+
+
+ 
+    .text-1 h1 {
+        font-size: 3.5rem;
+        padding-right: 300px;
+        letter-spacing: 20px;
+       
+        
+    }
+      .text-1 strong {
+       
+        color: #E47866;
+        border-bottom: 1px solid #E47866;
+    }
+
+    .text-1 p {
+        font-size: 1.2rem !important;
+        letter-spacing: 2px;
+    }
+
+
+    .section-2{
+        display: flex;
+        justify-content: space-around;
+        min-width: 800px;
+        background-color: #E47866;
+        height: 900px !important;
+        align-items: start;
+    }
+
+    .text-2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center; 
+        align-items: center;
+        height: 70%; 
+        padding: 100px;
+       
+    
+    }
+
+     .text-2 h1{
+       font-size:3.5rem;
+       letter-spacing: 3px;
+        margin-top: 100px;
+        color: white;
+       
+    }
+
+     .text-2 p{
+       padding: 20px;
+       background-color: #ffffff;
+       border-radius: 30px;
+       color: rgb(0, 0, 0);
+       font-weight: bold;
+       letter-spacing: 1px;
+       margin-top: 70px;
+    }
+    
+
+
+
+
+    
+    .text-4 {
+        display: flex;
+        flex-direction: column;
+       
+        height: 70%; 
+        padding: 100px;
+       
+    
+    }
+
+     .text-4 h1{
+       font-size:3.5rem;
+       letter-spacing: 3px;
+        margin-top: 100px;
+        color: rgb(0, 0, 0);
+       
+    }
+
+     .text-4 p{
+       padding: 20px;
+       background-color: #E47866;
+       border-radius: 30px;
+       color: rgb(255, 255, 255);
+       font-weight: bold;
+       letter-spacing: 1px;
+       margin-top: 70px;
+    }
+
+
+
+
+
+
+    .section-3{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 700px;
+    }
+
+    /* .image {
+        width: 600px;
+        height: 80%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        flex-shrink: 0;
+        
+    
+    } */
+
+    .count{
+        color:  #E47866;
+        font-size: 4em;
+    }
+
+
+   /* .image-1 img{
+        width:700px;
+        height: 900px !important;
+        border-bottom-left-radius: 30px;
+    } */
+
+
+    .image-1 {
+    width: 700px;
+    height: 900px;
+    border-bottom-left-radius: 30px;
+    overflow: hidden; /* important for border radius */
+}
+
+.image-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* makes the image cover the container */
+    object-position: center; /* optional, centers the image */
+    display: block;        /* removes bottom spacing */
+}
+
+    
+   .image-2 img{
+        position: relative;
+        bottom: 0 !important;
+        width: 800px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+      
+  }
+
+    .image-4 img{
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+  @media (max-width: 1200px) {
+    .text { max-width: 50%; }
+    .image { width: 400px; }
+  }
+
+  @media (max-width: 800px) {
+    section { flex-direction: column !important; justify-content: flex-start; align-items: center; }
+    .text { max-width: 90%; text-align: center; margin-bottom: 1rem; }
+    .image { width: 90%; height: 300px; }
+  }
+
+
+
+
+
+    .impact-header {
+        /* display: flex; */
+        align-items: center;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+
+    .impact-header .circle {
+        width: 50px;
+        height: 50px;
+        border: 1px solid #333;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+
+    .impact-header .line {
+        flex: 1;
+        height: 1px;
+        background-color: #ccc;
+        margin: 0 15px;
+    }
+
+    .impact-header .title {
+        font-size: 16px;
+        font-weight: 500;
+        color: #E47866;
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-top: 10px;
+    }
+
+    .sec-title{
+        color: white !important;
+    }
+    .top-text {
+        /* margin-bottom: 100px; */
+        position: relative;
+        top: 0 !important;
+    }
+    .f-title{
+        color: black;
+    }
+
+    .fou-title{
+        color: #000000;
+    }
+
+.section-3 {
+    position: relative; 
+    padding-left: 100px;
+}
+
+.rotated-text {
+    position: absolute;
+    bottom: 20%; 
+    left: -10% !important;  
+    transform: rotate(-90deg); 
+    transform-origin: bottom right; 
+    font-size: 10px;
+    color: #E47866; 
+    font-weight: bold;
+    letter-spacing: 5px;
+    pointer-events: none; 
+    border-bottom: 1px solid #E47866;
+}
+
+.section-4 {
+    position: relative;
+    /* display: flex; */
+    min-width: 800px; 
+    height: 100vh;
+}
+
+.image-4 img {
+    width: 700px; 
+    height: auto;
+   border-bottom-left-radius: 30px;
+   border-bottom-right-radius: 30px;
+}
+
+.section-5 {
+    position: relative;
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-end; 
+    align-items: center; 
+    min-width: 800px;
+    height: 100vh;
+    padding: 0;
+}
+
+.image-5 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+     
+     
+}
+
+.image-5 img {
+    width: 700px; 
+    height: auto;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    
+}
+
+
+.rotated-text-left {
+    position: absolute;
+    left: 20px; 
+    top:15%; 
+    transform: rotate(-90deg) translateY(-50%); 
+    transform-origin: left center;
+   font-size: 10px;
+    color: #E47866; 
+    font-weight: bold;
+    letter-spacing: 5px;
+    pointer-events: none; 
+    
+}
+.rotated-text-left:after {
+    content: "";
+    position: absolute;
+    right: 100%; 
+    top: 50%; 
+    height: 1px;
+    width: 400px; 
+    background-color: #E47866;
+    transform: rotate(0deg); 
+    transform-origin: left center;
+}
+
+.four-section-text{
+     font-size:3.5rem;
+     color:  #E47866;
+     margin-top: 40px;
+}
+
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 10;
+}
+
+
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-links li a {
+    position: relative; 
+    text-decoration: none;
+    color: #000000;
+    font-weight: 600;
+    transition: color 0.3s;
+    padding-bottom: 10px;
+    font-size: 15px;
+}
+
+.navbar .nav-links li a:after {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: #E47866;
+    content: "";
+    transform: scaleX(0);
+    transform-origin: center; 
+    transition: transform 0.4s;
+    
+}
+
+.navbar .nav-links li a:hover:after {
+    transform: scaleX(1); 
+    transform-origin: center;
+}
+
+.navbar .nav-links li a:hover {
+    color: #000000; 
+}
+.navbar .nav-links li.active a:after {
+    transform: scaleX(1);   
+    transform-origin: center;
+}
+
+.navbar .nav-links li.active a {
+    color: #000000; 
+}
+
+
+
+
+
+
+.partners-logos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    justify-items: center;
+    align-items: center;
+    margin-top: 190px;
+}
+
+.partners-logos img {
+    max-width: 110px;
+    height: auto;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <section>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'projects' %}">Projects</a></li>
+                <li class="active"><a href="{% url 'about' %}">About</a></li>
+                <li ><a href="{% url 'services' %}">Services</a></li>
+                <li><a href="{% url 'our-team' %}">Team</a></li>
+                <li><a href="{% url 'news' %}">News</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="text-1">
+            <h1>About <br><strong>MAONAH</strong></h1>
+            <p>From architectural
+                innovation to interior and exterior excellence,
+                we craft sustainable spaces  that redefine living.</p> 
+            <div class="impact-header">
+                <div class="circle">01</div>
+                <div class="line"></div>
+                <div class="title f-title">Our impact in numbers</div>
+            </div>  
+        </div>
+       
+    </section>
+    <section>
+        <!-- <div class="image" style="background-image: url('{% static "img/about-1.jpg" %}');"></div> -->
+        <div class="image-1">
+            <img src="{% static 'img/about-1.jpg' %}" alt="">
+        </div>
+    </section>
+
+   <section class="section-2">
+        <div class="text-2">
+            <!-- New top text -->
+            <span class="top-text">
+                <div class="impact-header">
+                    <div class="circle">02</div>
+                    <div class="line"></div>
+                    <div class="title sec-title">Our impact in numbers</div>
+                </div>
+            </span>
+
+            <h1>Crafting Dreams with Sustainable Precision</h1>
+            <p>Our process begins with understanding your vision. We blend innovative design,
+            eco-conscious practices, and expert collaboration to shape
+            spaces that exceed expectations, all while minimizing our ecological footprint.</p>
+        </div>
+    </section>
+
+    <section class="section-3" style="max-width:800px !important;">
+       
+        
+        <!-- <h2 class="mb-5">Our impact in numbers</h2> -->
+        <div class="impact-numbers">
+
+            <div class="impact-item">
+                <div class="counter__item">
+                    <div class="row">
+                        <div class="col-12 counter__item__number">
+                        <h2 class="count">85</h2>
+                    </div>
+                    <div class="col-12 counter__item__text">
+                        <p>Projects Completed</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="impact-item">
+                <div class="counter__item" >
+                    <div class="row">
+                        <div class="col-12 counter__item__number">
+                        <h2 class="count">120</h2>
+                    </div>
+                    <div class="col-12 counter__item__text">
+                        <p>Happy Clients</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="impact-item">
+                <div class="counter__item">
+                    <div class="row">
+                        <div class="col-12 counter__item__number">
+                        <h2 class="count">36</h2>
+                    </div>
+                    <div class="col-12 counter__item__text">
+                        <p>Award Received</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="impact-item">
+                <div class="counter__item">
+                    <div class="row">
+                        <div class="col-12 counter__item__number">
+                        <h2 class="count">36</h2>
+                    </div>
+                    <div class="col-12 counter__item__text">
+                        <p>Years Of Experience</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="impact-header">
+                <div class="circle">03</div>
+                <div class="line"></div>
+                <div class="title">Our impact in numbers</div>
+            </div>
+            <div class="rotated-text">MAONAH EC</div>
+        </div>
+        
+    </section>
+
+    
+
+   <section class="section-4">
+        <div class="text-4">
+            <!-- New top text -->
+           
+
+            
+            <p>Our process begins with understanding your vision. We blend innovative design,
+            eco-conscious practices, and expert collaboration to shape
+            spaces that exceed expectations, all while minimizing our ecological footprint.</p>
+            <h1>Crafting Dreams with Sustainable Precision</h1>
+             <span class="top-text">
+                <div class="impact-header">
+                    <div class="circle">04</div>
+                    <div class="line"></div>
+                    <div class="title fou-title">Our impact in numbers</div>
+                </div>
+            </span>
+        </div>
+    </section>
+    <section class="section-4">
+        <!-- Rotated text on the left -->
+        <div class="rotated-text-left">MAONAH EC</div>
+
+        <div class="image-4">
+            <img src="{% static 'img/about-3.jpg' %}" alt="">
+        </div>
+
+        <h1 class="four-section-text">Crafting Dreams with Sustainable Precision</h1>
+    </section>
+
+
+    <section class="section-5">
+      
+        <div class="image-5">
+            <img src="{% static 'img/about-2.jpg' %}" alt="">
+        </div>
+
+        
+    </section>
+
+
+
+    <section class="section-6">
+        <h1>About <br><strong>MAONAH</strong></h1>
+        <div class="partners-logos">
+            <img src="{% static 'img/logo/logo-1.png' %}" alt="Partner 1">
+            <img src="{% static 'img/logo/logo-2.png' %}" alt="Partner 2">
+            <img src="{% static 'img/logo/logo-3.png' %}" alt="Partner 3">
+            <img src="{% static 'img/logo/logo-4.png' %}" alt="Partner 4">
+            <img src="{% static 'img/logo/logo-5.png' %}" alt="Partner 5">
+            <img src="{% static 'img/logo/logo-6.png' %}" alt="Partner 6">
+            <img src="{% static 'img/logo/logo-7.png' %}" alt="Partner 7">
+            <img src="{% static 'img/logo/logo-8.png' %}" alt="Partner 8">
+            <img src="{% static 'img/logo/logo-9.png' %}" alt="Partner 9">
+            <img src="{% static 'img/logo/logo-10.png' %}" alt="Partner 10">
+            <img src="{% static 'img/logo/logo-11.png' %}" alt="Partner 11">
+            <img src="{% static 'img/logo/logo-12.png' %}" alt="Partner 12">
+            <img src="{% static 'img/logo/logo-13.png' %}" alt="Partner 13">
+            <img src="{% static 'img/logo/logo-14.png' %}" alt="Partner 14">
+            <img src="{% static 'img/logo/logo-15.png' %}" alt="Partner 15">
+            <img src="{% static 'img/logo/logo-16.png' %}" alt="Partner 16">
+            <img src="{% static 'img/logo/logo-17.png' %}" alt="Partner 17">
+            <img src="{% static 'img/logo/logo-18.png' %}" alt="Partner 18">
+            <img src="{% static 'img/logo/logo-19.png' %}" alt="Partner 19">
+            <img src="{% static 'img/logo/logo-20.png' %}" alt="Partner 20">
+            <img src="{% static 'img/logo/logo-21.png' %}" alt="Partner 21">
+            <img src="{% static 'img/logo/logo-22.png' %}" alt="Partner 22">
+            <img src="{% static 'img/logo/logo-23.png' %}" alt="Partner 23">
+            <img src="{% static 'img/logo/logo-24.png' %}" alt="Partner 24">
+            <img src="{% static 'img/logo/logo-25.png' %}" alt="Partner 25">
+        
+        </div>
+       
+
+        
+    </section>
+</div>
+
+
+
+
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+    const counters = document.querySelectorAll('.count');
+
+    counters.forEach(counter => {
+        const target = +counter.innerText; 
+        counter.innerText = '0'; 
+
+        const duration = 2000; 
+        const frameRate = 60; 
+        const totalFrames = Math.round(duration / (1000 / frameRate));
+        let frame = 0;
+
+        const countUp = setInterval(() => {
+        frame++;
+        const progress = frame / totalFrames;
+        const current = Math.round(target * progress);
+        counter.innerText = current;
+
+        if (frame === totalFrames) {
+            counter.innerText = target;
+            clearInterval(countUp);
+        }
+        }, 3000 / frameRate);
+    });
+    });
+</script>
+
+
+
+
+<script>
+    const container = document.querySelector('.container');
+        let isScrolling;
+        let scrollTarget = container.scrollLeft;
+
+        container.addEventListener('wheel', (e) => {
+        e.preventDefault();
+
+        scrollTarget += e.deltaY;
+
+        scrollTarget = Math.max(0, Math.min(container.scrollWidth - container.clientWidth, scrollTarget));
+
+        if (isScrolling) cancelAnimationFrame(isScrolling);
+
+        const start = container.scrollLeft;
+        const distance = scrollTarget - start;
+        const duration = 100; 
+        const startTime = performance.now();
+
+        function animate(time) {
+            const elapsed = time - startTime;
+            const t = Math.min(1, elapsed / duration);
+            const ease = t < 0.5 ? 2*t*t : -1 + (4 - 2*t)*t; 
+            container.scrollLeft = start + distance * ease;
+            if (t < 1) isScrolling = requestAnimationFrame(animate);
+        }
+
+        isScrolling = requestAnimationFrame(animate);
+    }, { passive: false });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,821 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+     <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | Careers</title>
+    <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+01 123 456 789</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                       <ul>
+                            <li ><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                             <li><a href="{% url 'news' %}">News</a></li>
+                             <li class="active"><a href="{% url 'careers' %}">Careers</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+
+
+
+
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      /* font-family: 'Helvetica Neue', Arial, sans-serif; */
+      color: #d9d9d9;
+    }
+
+  
+
+    .careers-container{
+        max-width: 1200px;
+        /* margin: 50px auto; */
+        padding: 20px;
+        /* margin-top: 140px; */
+    }
+
+    .step-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #E47866;
+      border-radius: 55px;
+      padding: 40px 60px;
+      margin-bottom: 80px;
+    }
+
+   
+
+ 
+
+    .step-number {
+      font-size: 120px;
+      font-weight: 300;
+      color: #0e0d0d;
+      flex-shrink: 0;
+    }
+
+    .step-content {
+      text-align: left;
+      max-width: 500px;
+    }
+
+    .step-content h2 {
+      font-size: 24px;
+      margin: 0;
+      font-weight: 600;
+      color: #000000;
+    }
+
+    .step-content span {
+      display: block;
+      font-size: 12px;
+      color: #000000;
+      margin-bottom: 5px;
+      letter-spacing: 2px;
+    }
+
+    .step-content p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #383838;
+      margin-top: 10px;
+    }
+
+    .step-arrow {
+      font-size: 40px;
+      color: #000000;
+      margin-left: 20px;
+    }
+
+
+    .step-arrow2 {
+        transform: rotate(180deg);
+        font-size: 40px;
+      color: #000000;
+      margin-left: 20px;
+    }
+
+    .step-inline {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 30px;
+    }
+
+
+
+
+
+
+/* Animate.css optional for entrance */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+
+.modal-content {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Gradient header text */
+.modal-header h5 {
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+
+
+/* Gradient headings inside cards */
+.text-gradient {
+    background: linear-gradient(90deg, #E47866, #FF9F8E);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+}
+
+/* Requirements check marks */
+#jobRequirements li::before {
+    content: "✔";
+    color: #E47866;
+    margin-right: 10px;
+}
+
+/* Footer buttons hover */
+.btn-hover-gradient {
+    background: linear-gradient(90deg, #E47866, #FF9F8E);
+    border: none;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.btn-hover-gradient:hover {
+    background: linear-gradient(90deg, #FF9F8E, #E47866);
+    transform: translateY(-2px);
+}
+
+/* Close button */
+.modal-header .close {
+    font-size: 2rem;
+    opacity: 1;
+}
+
+.list-unstyled li strong ,.list-unstyled li span
+{
+    color: black !important;
+}
+.job-requirements-card ul{
+    color: black !important;
+}
+
+    
+  </style>
+
+
+
+
+
+<div class="container-fluid" style="transform: translateY(20%); margin-bottom: -50px">
+  <div class="row justify-content-center align-itmes-center">
+    <div class="col-lg-12">
+      <div class="hero row">
+       
+
+        <div class="right col-lg-6 col-md-12 d-flex align-items-center justify-content-center position-relative">
+          <img class="portrait" src="{% static 'img/career2.png' %}" alt="portrait" />
+          <!-- <div class="accent-box" title="Next"></div> -->
+        </div>
+        
+        <div class="left col-lg-6 col-md-12">
+          <div class="socials">
+            <a href="#">◷</a>
+            <a href="#">ᗂ</a>
+            <a href="#">◎</a>
+            <a href="#">◦</a>
+          </div>
+
+          <div class="kicker">Your Future Starts  Here</div>
+          <h1><span style="font-family:Poppins;font-weight:600">Design </span> 
+              <span style="font-weight:300;color:#9aa0a6">Your </span>
+          </h1>
+
+          <div class="big-design">JOURNEY.</div>
+
+           <div class="about-career">
+                <div class="dot"></div>
+                <a href="#">Join Our Team</a>
+            </div>
+
+            <div class="about-career-button mt-3">
+    <button class="resume-btn" data-toggle="modal" data-target="#resumeModal">
+        Upload Your Resume
+    </button>
+</div>
+
+        </div>
+
+        <div class="divider d-none d-lg-block"></div>
+        <div class="brand-vertical d-none d-lg-flex">Careers<span class="dot-accent"></span></div>
+        <div class="small-date d-none d-lg-block">Maonah</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+/* background:linear-gradient(180deg,#2b2d2f 0%, #2b2d2f 100%); */
+/* font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; */
+color:#000;
+}
+
+
+.hero{
+    /* background:#2b2d2f; */
+    border-radius:8px;
+    /* box-shadow:0 30px 60px rgba(0,0,0,0.6), 0 6px 14px rgba(0,0,0,0.3) inset; */
+    position:relative;
+    overflow:hidden; 
+   
+}
+
+
+.left{
+padding:56px 64px;
+/* background:linear-gradient(90deg,rgba(255,255,255,0.01) 0%,transparent 60%); */
+}
+
+
+.socials{position:absolute;left:24px;top:120px;display:flex;flex-direction:column;gap:18px}
+.socials a{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;background:transparent;border:1px solid rgba(255,255,255,0.1);color:#000000;font-size:12px;text-decoration:none}
+
+
+.kicker{color:#9aa0a6;font-size:13px;margin-bottom:10px}
+h1{font-family:'Montserrat';font-weight:700;font-size:36px;margin:0 0 6px 0}
+
+
+.big-design{
+font-family:'Montserrat';font-weight:300;letter-spacing:6px;font-size:88px;color:transparent;
+-webkit-text-stroke:1px rgba(255,90,26,0.25);opacity:0.95;margin:0;line-height:0.9
+}
+
+
+.about-career{display:flex;align-items:center;gap:12px;margin-top:52px }
+.dot{width:10px;height:10px;border-radius:50%;background:#9aa0a6;display:inline-block}
+.about-career a{color:#9aa0a6;text-decoration:none;font-size:13px}
+
+.resume-btn {
+  padding: 10px 22px;
+  background: #E47866;        
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+  background: #e4796693;       
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.divider{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:90%;width:1px;background:linear-gradient(180deg,transparent,#303233,transparent);z-index:2}
+
+
+.brand-vertical{position:absolute;left:48%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font-family:'Montserrat';font-weight:900;font-size:56px;letter-spacing:3px;color:#E47866;z-index:3;display:flex;align-items:center;gap:10px }
+.brand-vertical .dot-accent{width:12px;height:12px;border-radius:50%;background:#ff5a1a;display:inline-block;margin-left:8px}
+
+
+.portrait{width:100%;height:auto;object-fit:cover;filter:grayscale(1) contrast(0.9) brightness(0.85); }
+
+
+.accent-box{position:absolute;right:36px;top:50%;transform:translateY(-50%);width:64px;height:64px;background:#ff5a1a;border-radius:4px;display:grid;place-items:center;cursor:pointer}
+.accent-box::after{content:'→';font-weight:700;color:#fff}
+
+
+.small-date{position:absolute;left:48%;bottom:26px;transform:translateX(-50%);color:rgba(3, 3, 3, 0.11);font-size:12px;writing-mode:vertical-rl;text-orientation:mixed}
+
+</style>
+
+
+
+
+    <section>
+        <div class="container careers-container">
+
+            <div class="step-card" style="margin-top: 170px;">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <span>12 -&nbsp;&nbsp; SEP</span>
+                    <h2>CHOOSE THE RIGHT DIRECTION</h2>
+                    <p>More than 12 design directions. From UX to advanced 3D. We have more than 50 mentors for any design
+                        ways.</p>
+                </div>
+                <a href="#" class="job-arrow" data-toggle="modal" data-target="#jobModal"
+                    data-job-title="UX Designer"
+                    data-job-department="Design"
+                    data-job-location="Muscat, Oman"
+                    data-job-education="Bachelor’s in Design, UI/UX or similar"
+                    data-job-experience="2+ years"
+                    data-job-type="Full-time"
+                    data-job-description="We are looking for a UX Designer with experience in Figma, Adobe XD, and user research. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta corrupti culpa esse molestias velit quos, accusamus pariatur sapiente ab! Ducimus sint dolorum voluptas, veniam maxime sit amet ad iste voluptatibus ullam quos autem quibusdam possimus eum nihil ipsa dolores consequuLorem ipsum dolor sit amet consectetur adipisicing elit. Dicta corrupti culpa esse molestias velit quos, accusamus pariatur sapiente ab! Ducimus sint dolorum voluptas, veniam maxime sit amet ad iste voluptatibus ullam quos autem quibusdam possimus eum nihil ipsa dolores consLorem ipsum dolor sit amet consectetur adipisicing elit. Dicta corrupti culpa esse molestias velit quos, accusamus pariatur sapiente ab! Ducimus sint dolorum voluptas, veniam maxime sit amet ad iste voluptatibus ullam quos autem quibusdam possimus eum nihil ipsa dolores consequuntur nisi obcaecati porro illum sunt enim omnis? Expedita, unde nihil?equuntur nisi obcaecati porro illum sunt enim omnis? Expedita, unde nihil?ntur nisi obcaecati porro illum sunt enim omnis? Expedita, unde nihil?"
+                    data-job-requirements="User research, Wireframing, Prototyping, UI design"
+                    data-job-link="https://yourwebsite.com/apply/ux-designer">
+                    <div class="step-arrow">➔</div>
+                </a>
+            </div>
+
+            <div class="step-card">
+                <a href="#" class="job-arrow" data-toggle="modal" data-target="#jobModal"
+                    data-job-title="3D Designer"
+                    data-job-department="3D / Visualization"
+                    data-job-location="Muscat, Oman"
+                    data-job-education="Bachelor’s in 3D Design, Architecture, or similar"
+                    data-job-experience="3+ years"
+                    data-job-type="Full-time"
+                    data-job-description="Looking for a 3D Designer skilled in Blender and 3D modeling for architectural visualization."
+                    data-job-requirements="Blender, 3D Modeling, Rendering, Texturing"
+                    data-job-link="https://yourwebsite.com/apply/3d-designer">
+                    <div class="step-arrow2">➔</div>
+                </a>
+                <div class="step-content">
+                    <span>14 -&nbsp;&nbsp; SEP</span>
+                    <h2>CHOOSE THE RIGHT DIRECTION</h2>
+                    <p>More than 12 design directions. From UX to advanced 3D. We have more than 50 mentors for any design
+                        ways.</p>
+                </div>
+                <div class="step-number">02</div>
+            </div>
+
+        </div>
+    </section> 
+
+   <!-- Fancy Job Info Modal -->
+    <!-- Fancy Job Info Modal -->
+<div class="modal fade" id="jobModal" tabindex="-1" aria-labelledby="jobModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content shadow-lg rounded-5 animate__animated animate__fadeInDown">
+        
+        <!-- Modal Header -->
+            <div class="modal-header border-0" style="background: linear-gradient(120deg, #E47866, #FF9F8E); border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+                <h5 class="modal-title text-white display-6" id="jobModalLabel">Job Title</h5>
+                <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true" style="font-size: 2rem;">&times;</span>
+                </button>
+            </div>
+
+        <!-- Modal Body -->
+            <div class="modal-body p-5" style="background: #fff;">
+                <!-- Page 1: Job Info -->
+                <div id="jobInfoPage">
+                <div class="row">
+                    <div class="col-lg-6 border-right pr-5">
+                    <div class="job-info-card p-3 mb-4 rounded-3 ">
+                        <ul class="list-unstyled mb-0">
+                        <li><i class="fas fa-briefcase"></i> <strong>Department:</strong> <span id="jobDepartment"></span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> <span id="jobLocation"></span></li>
+                        <li><i class="fas fa-graduation-cap"></i> <strong>Education:</strong> <span id="jobEducation"></span></li>
+                        <li><i class="fas fa-clock"></i> <strong>Experience:</strong> <span id="jobExperience"></span></li>
+                        <li><i class="fas fa-user-clock"></i> <strong>Job Type:</strong> <span id="jobType"></span></li>
+                        </ul>
+                    </div>
+                    </div>
+                    <div class="col-lg-6 border-right pr-5">
+                    <div class="job-requirements-card p-3 rounded-3 ">
+                        <h6 class="text-gradient">Requirements:</h6>
+                        <ul id="jobRequirements" class="list-unstyled mb-0"></ul>
+                    </div>
+                    </div>
+                    <div class="col-lg-12">
+                    <div class="job-description-card p-3 rounded-3 ">
+                        <h6 class="text-gradient">Job Description:</h6>
+                        <p id="jobDescription"></p>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Page 2: Apply Form -->
+                <div id="applyFormPage" style="display: none;">
+                    <div class="d-flex align-items-center mb-4">
+                        <button class="btn btn-link text-dark mr-3" id="backToInfo">
+                        ← Back
+                        </button>
+                        <h4 class="mb-0 text-gradient">Start Your Journey With Us</h4>
+                    </div>
+                    <form id="applyForm">
+                        <div class="form-row">
+                            <div class="form-group col-md-6 fancy-input">
+                                <input type="text" placeholder=" " required />
+                                <label>Name</label>
+                            </div>
+                            <div class="form-group col-md-6 fancy-input">
+                                <input type="text" placeholder=" " required />
+                                <label>Surname</label>
+                            </div>
+                            </div>
+
+
+                            <div class="form-row">
+                            <div class="form-group col-md-6 fancy-input">
+                                <input type="tel" placeholder=" " required />
+                                <label>Phone</label>
+                            </div>
+                            <div class="form-group col-md-6 fancy-input">
+                                <input type="email" placeholder=" " required />
+                                <label>Email</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><strong>Upload Resume</strong></label>
+                           <div class="upload-area">
+                                <div class="upload-drag">
+                                    <i class="fas fa-cloud-upload-alt fa-2x mb-2"></i>
+                                    <p class="mb-1">Drag & Drop your file here</p>
+                                    <p class="small text-muted">or click to select</p>
+                                    <input type="file" class="resumeInput" hidden accept=".pdf,.doc,.docx" />
+                                </div>
+                                <div class="file-details d-none">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="fileName"></span>
+                                        <button type="button" class="btn btn-sm btn-danger removeFile"><i class="fas fa-times"></i></button>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                                    </div>
+                                    <small class="uploadMessage mt-2 d-block"></small>
+                                </div>
+                            </div>
+
+                        </div>
+                        <button type="submit" class="btn btn-hover-gradient rounded-pill px-5 py-2">Submit</button>
+                    </form>
+                </div>
+            </div>
+
+        <!-- Modal Footer -->
+        <div class="modal-footer border-0 pt-0" id="jobFooter">
+            <button type="button" class="btn btn-secondary rounded-pill px-5 py-2 shadow-sm" data-dismiss="modal">Close</button>
+            <button id="openApplyForm" class="btn btn-primary rounded-pill px-5 py-2 shadow-sm btn-hover-gradient">Apply Now</button>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+<!-- Resume Upload Modal -->
+<div class="modal fade" id="resumeModal" tabindex="-1" role="dialog" aria-labelledby="resumeModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered" role="document">
+    <div class="modal-content">
+            <div class="modal-header border-0" style="background: linear-gradient(120deg, #E47866, #FF9F8E); border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+                <h5 class="modal-title text-white display-6">Upload Your Resume</h5>
+                <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true" style="font-size: 2rem;">&times;</span>
+                </button>
+            </div>
+        <div class="modal-body p-5">
+    
+            <form id="applyForm">
+                <div class="form-row">
+                    <div class="form-group col-md-6 fancy-input">
+                        <input type="text" placeholder=" " required />
+                        <label>Name</label>
+                    </div>
+                    <div class="form-group col-md-6 fancy-input">
+                        <input type="text" placeholder=" " required />
+                        <label>Surname</label>
+                    </div>
+                    </div>
+
+
+                    <div class="form-row">
+                    <div class="form-group col-md-6 fancy-input">
+                        <input type="tel" placeholder=" " required />
+                        <label>Phone</label>
+                    </div>
+                    <div class="form-group col-md-6 fancy-input">
+                        <input type="email" placeholder=" " required />
+                        <label>Email</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label><strong>Upload Resume</strong></label>
+                    <div class="upload-area">
+                        <div class="upload-drag">
+                            <i class="fas fa-cloud-upload-alt fa-2x mb-2"></i>
+                            <p class="mb-1">Drag & Drop your file here</p>
+                            <p class="small text-muted">or click to select</p>
+                            <input type="file" class="resumeInput" hidden accept=".pdf,.doc,.docx" />
+                        </div>
+                        <div class="file-details d-none">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fileName"></span>
+                                <button type="button" class="btn btn-sm btn-danger removeFile"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                            </div>
+                            <small class="uploadMessage mt-2 d-block"></small>
+                        </div>
+                    </div>
+
+                </div>
+                <button type="submit" class="btn btn-hover-gradient rounded-pill px-5 py-2">Submit</button>
+            </form>
+              
+        </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<style>
+.fancy-input {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.fancy-input input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #000;
+  transition: border-color 0.3s ease;
+}
+
+.fancy-input input:focus {
+  outline: none;
+  border-bottom: 2px solid #E47866; 
+}
+
+.fancy-input label {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: #777;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+.fancy-input input:focus + label,
+.fancy-input input:not(:placeholder-shown) + label {
+  top: -12px;
+  font-size: 12px;
+  color: #E47866;
+}
+</style>
+
+
+<style>
+    .upload-area {
+  border: 2px dashed #E47866;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.upload-area.dragover {
+  background: #ffe6e0;
+  border-color: #FF9F8E;
+}
+.file-details {
+  text-align: left;
+}
+#fileName {
+  font-weight: 600;
+  color: #000;
+}
+.progress {
+  height: 8px;
+  border-radius: 10px;
+}
+</style>
+
+
+
+<script>
+document.querySelectorAll(".upload-area").forEach(area => {
+    const resumeInput = area.querySelector(".resumeInput");
+    const fileDetails = area.querySelector(".file-details");
+    const fileName = area.querySelector(".fileName");
+    const removeFileBtn = area.querySelector(".removeFile");
+    const progressBar = area.querySelector(".progress-bar");
+    const uploadMessage = area.querySelector(".uploadMessage");
+
+    // Click to open file selector
+    area.addEventListener("click", () => resumeInput.click());
+
+    // Drag over
+    area.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        area.classList.add("dragover");
+    });
+
+    // Drag leave
+    area.addEventListener("dragleave", () => area.classList.remove("dragover"));
+
+    // Drop file
+    area.addEventListener("drop", (e) => {
+        e.preventDefault();
+        area.classList.remove("dragover");
+        if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]);
+    });
+
+    // File selection via input
+    resumeInput.addEventListener("change", () => {
+        if (resumeInput.files.length) handleFile(resumeInput.files[0]);
+    });
+
+    // Remove file
+    removeFileBtn.addEventListener("click", () => {
+        resumeInput.value = "";
+        fileDetails.classList.add("d-none");
+        progressBar.style.width = "0%";
+        uploadMessage.textContent = "";
+    });
+
+    // Handle file display and start fake upload
+    function handleFile(file) {
+        fileName.textContent = file.name;
+        fileDetails.classList.remove("d-none");
+        startUpload(file);
+    }
+
+    // Fake upload progress
+    function startUpload(file) {
+        let progress = 0;
+        uploadMessage.textContent = "";
+        const interval = setInterval(() => {
+            progress += 10;
+            progressBar.style.width = progress + "%";
+            if (progress >= 100) {
+                clearInterval(interval);
+                setTimeout(() => {
+                    uploadMessage.textContent = "✅ Upload successful!";
+                    uploadMessage.style.color = "green";
+                }, 500);
+            }
+        }, 300);
+    }
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+  
+
+    <script>
+        const jobArrows = document.querySelectorAll('.job-arrow');
+
+        jobArrows.forEach(arrow => {
+            arrow.addEventListener('click', function () {
+                document.getElementById('jobModalLabel').innerText = this.getAttribute('data-job-title');
+                document.getElementById('jobDepartment').innerText = this.getAttribute('data-job-department');
+                document.getElementById('jobLocation').innerText = this.getAttribute('data-job-location');
+                document.getElementById('jobEducation').innerText = this.getAttribute('data-job-education');
+                document.getElementById('jobExperience').innerText = this.getAttribute('data-job-experience');
+                document.getElementById('jobType').innerText = this.getAttribute('data-job-type');
+                document.getElementById('jobDescription').innerText = this.getAttribute('data-job-description');
+
+                // Populate requirements list
+                const requirements = this.getAttribute('data-job-requirements').split(',');
+                const reqList = document.getElementById('jobRequirements');
+                reqList.innerHTML = '';
+                requirements.forEach(req => {
+                    const li = document.createElement('li');
+                    li.innerText = req.trim();
+                    reqList.appendChild(li);
+                });
+
+                document.getElementById('applyButton').setAttribute('href', this.getAttribute('data-job-link'));
+            });
+        });
+    </script>
+
+    <script>
+        document.getElementById("openApplyForm").addEventListener("click", function() {
+            document.getElementById("jobInfoPage").style.display = "none";
+            document.getElementById("jobFooter").style.display = "none";
+            document.getElementById("applyFormPage").style.display = "block";
+        });
+
+        document.getElementById("backToInfo").addEventListener("click", function() {
+            document.getElementById("applyFormPage").style.display = "none";
+            document.getElementById("jobInfoPage").style.display = "block";
+            document.getElementById("jobFooter").style.display = "flex";
+        });
+    </script>
+
+
+
+<!-- Js Plugins -->
+<script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+</body>
+
+</html>

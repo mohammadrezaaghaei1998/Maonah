@@ -1,0 +1,69 @@
+
+            <!-- Slide 1 -->
+            <section class="velo-slide">
+                <!-- <span class="velo-slider__hint"><span><span>Chek Them Bldgs</span></span></span>  -->
+                <div class="velo-slide__bg">
+                    <span class="border"><span></span></span> <!-- Img -->
+                    <figure class="velo-slide__figure" style="background-image: url('{% static "img/project/project-p1.jpg" %}')"></figure>
+                </div>
+                
+                <header class="velo-slide__header">
+                    <h3 class="velo-slide__title"><span class="oh"><span>The Name Is</span></span><span class="oh"><span>Stephen Scaff</span></span></h3>
+                    <!-- <p class="velo-slide__text"><span class="oh"><span>I'm a Creative Developer currently building web things at the Seattle Branding + Interactive firm, Urban Influence.</span></span></p> -->
+                    <span class="velo-slide__btn"><a class="btn-draw btn--white" href="#"><span class="btn-draw__text"><span>View Work</span></span></a></span>
+                </header>
+            </section>
+
+
+
+
+              <!-- Slide 2 -->
+            <section class="velo-slide">
+                <!-- <span class="velo-slider__hint"><span><span>Chek Them Bldgs</span></span></span>  -->
+                <div class="velo-slide__bg">
+                    <span class="border"><span></span></span> <!-- Img -->
+                    <figure class="velo-slide__figure" style="background-image: url('{% static "img/project/project-p2.jpg" %}')"></figure>
+                </div>
+                
+                <header class="velo-slide__header">
+                    <h3 class="velo-slide__title"><span class="oh"><span>The Name Is</span></span><span class="oh"><span>Stephen Scaff</span></span></h3>
+                    <!-- <p class="velo-slide__text"><span class="oh"><span>I'm a Creative Developer currently building web things at the Seattle Branding + Interactive firm, Urban Influence.</span></span></p> -->
+                    <span class="velo-slide__btn"><a class="btn-draw btn--white" href="#"><span class="btn-draw__text"><span>View Work</span></span></a></span>
+                </header>
+            </section>
+
+
+
+
+               <!-- Slide 3 -->
+            <section class="velo-slide">
+                <!-- <span class="velo-slider__hint"><span><span>Chek Them Bldgs</span></span></span>  -->
+                <div class="velo-slide__bg">
+                    <span class="border"><span></span></span> <!-- Img -->
+                    <figure class="velo-slide__figure" style="background-image: url('{% static "img/project/project-p3.jpg" %}')"></figure>
+                </div>
+                
+                <header class="velo-slide__header">
+                    <h3 class="velo-slide__title"><span class="oh"><span>The Name Is</span></span><span class="oh"><span>Stephen Scaff</span></span></h3>
+                    <!-- <p class="velo-slide__text"><span class="oh"><span>I'm a Creative Developer currently building web things at the Seattle Branding + Interactive firm, Urban Influence.</span></span></p> -->
+                    <span class="velo-slide__btn"><a class="btn-draw btn--white" href="#"><span class="btn-draw__text"><span>View Work</span></span></a></span>
+                </header>
+            </section>
+
+
+
+
+                <!-- Slide 4 -->
+            <section class="velo-slide">
+                <!-- <span class="velo-slider__hint"><span><span>Chek Them Bldgs</span></span></span>  -->
+                <div class="velo-slide__bg">
+                    <span class="border"><span></span></span> <!-- Img -->
+                    <figure class="velo-slide__figure" style="background-image: url('{% static "img/project/project-p4.jpg" %}')"></figure>
+                </div>
+                
+                <header class="velo-slide__header">
+                    <h3 class="velo-slide__title"><span class="oh"><span>The Name Is</span></span><span class="oh"><span>Stephen Scaff</span></span></h3>
+                    <!-- <p class="velo-slide__text"><span class="oh"><span>I'm a Creative Developer currently building web things at the Seattle Branding + Interactive firm, Urban Influence.</span></span></p> -->
+                    <span class="velo-slide__btn"><a class="btn-draw btn--white" href="#"><span class="btn-draw__text"><span>View Work</span></span></a></span>
+                </header>
+            </section>

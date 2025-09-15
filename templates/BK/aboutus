@@ -1,0 +1,661 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC | About Us</title>
+    <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+    
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/aboutus.css' %}" type="text/css">
+    <style>
+        .hero-inner{
+            /* background-image: url('https://images.unsplash.com/photo-1442188950719-e8a67aea613a?fit=crop&fm=jpg&h=975&q=80&w=1925'); */
+            background-image: url("{% static 'img/about-bg.png' %}");
+            background-size: cover;
+            background-position: center;
+            display: table;
+            width: 100%;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+        
+        }
+    </style>
+</head>
+
+<body>
+     <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+    <!-- Page Preloder -->
+    <!-- <div id="preloder">
+        <div class="loader"></div>
+    </div> -->
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li class="active"><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+
+
+  <!-- Hero Section Begin -->
+  
+    <!-- Hero Section End -->
+
+
+
+<div class="hero">
+	<div class="hero-inner">
+        <div class="hero-title">
+            <h1 class="text-light title font-2">time machine</h1>
+            <p class="text-capitalize text-light">here starts awesomeness</p>
+        </div>
+        <a href="#" class="sd">Scroll Down</a>
+	</div>
+</div>
+<div class="content clearfix">
+	<section class="timeline-section" id="timeline"> 
+        <div class="stage">
+            <div class="hud">
+                <div class="dial-wrap">
+                    <div class="dial" id="dial">
+                    <div class="knob" id="dialKnob"></div>
+                    </div>
+                    <div class="dial-label">SCROLL</div>
+                </div>
+
+                <div class="rail"></div>
+                <div class="rail-fill" id="railFill"></div>
+            </div>
+
+            <div class="track-viewport" id="viewport">
+                <div class="track" id="track">
+                    <!-- CARD 1 -->
+                    <article class="card lane-top" data-year="2012">
+                        <div class="year">1</div>
+                        <img src="{% static 'img/about-1.jpg' %}" alt="2012">
+                        <div class="desc">Grand opening of the new manufacturing facility.</div>
+                    </article>
+
+                    <!-- CARD 2 -->
+                    <article class="card lane-bot" data-year="2013">
+                        <div class="year">2</div>
+                        <img src="{% static 'img/about-2.jpg' %}" alt="2013">
+                        <div class="desc">Early successes marked by notable projects and recognition.</div>
+                    </article>
+
+                    <!-- CARD 3 -->
+                    <article class="card lane-top" data-year="2014">
+                        <div class="year">3</div>
+                        <img src="{% static 'img/about-3.jpg' %}" alt="2014">
+                        <div class="desc">Expansion into international markets and new partnerships.</div>
+                    </article>
+
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+	<!-- <div class="container" style="height: 100vh"></div> -->
+</div>
+
+<!-- <section  style="position: relative; top: 15% !important;">
+<div class="row align-items-center p-5" 
+     style="background-image: url('{% static "img/testimonial/testimonial-bg.jpg" %}');">
+            <div class="col-lg-6">
+                <img src="{% static 'img/about-bg.png' %}" alt=""  style="background-size: 50%;  background-position: center;">
+            </div>
+            <div class="col-lg-6" >
+                <h1>Maonah Engineering Consultancy</h1>
+            </div>
+       </div>
+       
+</section> -->
+
+
+<!-- <div class="spacer"></div> -->
+
+
+<!-- <div class="spacer"></div> -->
+
+
+
+
+
+
+
+
+   
+
+    <!-- About Page Section Begin -->
+    <section class="about-page spad" style=" padding: 60px 20px;">
+       <div class="container">
+            <div class="impact-header mt-5">
+                <div class="circle">01</div>
+                <div class="line"></div>
+                <div class="title">who are we</div>
+            </div>
+       </div>
+        <div class="container">
+            <div class="row mt-5">
+                <div class="col-lg-4 col-md-4 mt-5">
+                    <div class="about__text about__page__text">
+                        <div class="section-title">
+                            <!-- <span>who are we</span> -->
+                            <h2>About Us</h2>
+                        </div>
+                        <div class="about__para__text">
+                            <p>As you might expect of a company that began as a high-end interiors contractor.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8">
+                    <div class="about__page__services">
+                        <div class="about__page__services__text">
+                            <p>Metasurfaces are generally designed by placing scatterers in periodic or pseudo-periodic
+                                grids. We propose and discuss design rules for functional metasurfaces with randomly
+                            placed. Anisotropic elements that randomly sample. Quisque sit amet nisl ante.</p>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="services__item">
+                                    <img src="{% static 'img/services/services-5.png' %}" alt="">
+                                    <h4>Our Mission</h4>
+                                    <p>As you might expect of a company that began as a high-end interiors contractor,
+                                    we pay strict attention. Anisotropic elements that randomly sample.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="services__item">
+                                    <img src="{% static 'img/services/services-6.png' %}" alt="">
+                                    <h4>Our Vision</h4>
+                                    <p>Our commitment to exceptional quality has never wavered. To day ranks as one of
+                                        the most highly-regarded construction. Anisotropic elements that randomly
+                                    sample.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Page Section End -->
+
+
+
+     <!-- Testimonial Section Begin -->
+    <section class="testimonial spad set-bg" data-setbg="{% static 'img/testimonial/testimonial-bg.jpg' %}" style=" padding: 60px 20px;">
+        <div class="container">
+            <div class="impact-header">
+                <div class="circle">02</div>
+                <div class="line"></div>
+                <div class="title">Our Clients</div>
+            </div>
+        </div>
+        
+        <div class="container">
+            
+         
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="section-title">
+                        <!-- <span>Our Clients</span> -->
+                        <h2> List of most prestigious clients we are working with</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="logo__carousel owl-carousel">
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-1.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-2.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-3.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-4.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-5.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-6.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-7.png' %}" alt=""></a>
+                        </div>
+                        <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-8.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-9.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-10.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-11.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-12.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-13.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-14.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-15.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-16.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-17.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-18.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-19.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-20.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-21.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-22.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-23.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-24.png' %}" alt=""></a>
+                        </div>
+                         <div class="logo__carousel__item">
+                            <a href="#"><img src="{% static 'img/logo/logo-25.png' %}" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonial Section End -->
+
+
+
+ <section class="impact-section">
+    <div class="container">
+        <div class="impact-header">
+            <div class="circle">03</div>
+            <div class="line"></div>
+            <div class="title">Our impact in numbers</div>
+        </div>
+    </div>
+    
+    <!-- <h2 class="mb-5">Our impact in numbers</h2> -->
+    <div class="impact-numbers">
+
+        <div class="impact-item">
+            <div class="counter__item">
+                <div class="row">
+                    <div class="col-12 counter__item__number">
+                    <h2 class="count">85</h2>
+                </div>
+                <div class="col-12 counter__item__text">
+                    <p>Projects Completed</p>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="impact-item">
+            <div class="counter__item">
+                <div class="row">
+                    <div class="col-12 counter__item__number">
+                    <h2 class="count">120</h2>
+                </div>
+                <div class="col-12 counter__item__text">
+                    <p>Happy Clients</p>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="impact-item">
+            <div class="counter__item">
+                <div class="row">
+                    <div class="col-12 counter__item__number">
+                    <h2 class="count">36</h2>
+                </div>
+                <div class="col-12 counter__item__text">
+                    <p>Award Received</p>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="impact-item">
+            <div class="counter__item">
+                <div class="row">
+                    <div class="col-12 counter__item__number">
+                    <h2 class="count">36</h2>
+                </div>
+                <div class="col-12 counter__item__text">
+                    <p>Years Of Experience</p>
+                </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+  </section>
+
+
+
+
+    <!-- Call To Action Section Begin -->
+    <section class="callto spad set-bg" data-setbg="{% static 'img/call-bg.jpg' %}">
+        <div class="container">
+            <div class="row d-flex justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <div class="callto__text">
+                        <span>Why choose us?</span>
+                        <h2>Our ability to bring outstanding results to our customers.</h2>
+                        <a href="#" class="primary-btn">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Call To Action Section End -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer Section Begin -->
+    <footer class="footer set-bg" data-setbg="{% static 'img/footer-bg.jpg' %}">
+        <div class="container">
+          
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__logo">
+                            <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                        </div>
+                        <p> PO Box: 2143, PC: 113 AlKhuwair ,<br /> Muscat. Sultanate of Oman.</p>
+                     
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Find Us</h6>
+                           <p> 4th Floor, Al Madina Business Centre Muscat Grand Mall, Alkhuwair Sultanate of Oman</p>
+                    </div>
+                </div>
+              
+                 <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__widget">
+                            <h6>Stay Connected</h6>
+                        
+                        </div>
+                     
+                        <div class="footer__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__address">
+                        <h6>Get In Touch</h6>
+                        <ul>
+                            <li> E-mail: admin@maonahconsultants.com</li>
+                            <li>Phone: +968 92195532</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 text-center mb-2">
+                        <div class="copyright__text">
+                        <p>Copyright © 
+                            
+                            2025 Maonah EC. All rights reserved.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer Section End -->
+
+
+
+
+
+
+
+
+<!-- Js Plugins -->
+<script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.slicknav.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/slick.min.js' %}"></script>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- jQuery Mousewheel plugin -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+<script src="{% static 'js/main.js' %}"></script>
+<script src="{% static 'js/header.js' %}"></script>
+<script src="{% static 'js/backtoup.js' %}"></script>
+
+
+<script>
+    document.getElementById("toggle-team").addEventListener("click", function () {
+        const hiddenTeam = document.querySelectorAll(".team__item.hidden");
+        const btn = this;
+
+        if (btn.textContent === "View All") {
+            hiddenTeam.forEach(item => item.classList.add("show"));
+            btn.textContent = "Show Less";
+        } else {
+            hiddenTeam.forEach(item => item.classList.remove("show"));
+            btn.textContent = "View All";
+        }
+    });
+</script>
+
+
+
+
+<script>
+  (() => {
+    const section   = document.getElementById('timeline');
+    const track     = document.getElementById('track');
+    const viewport  = document.getElementById('viewport');
+    const railFill  = document.getElementById('railFill');
+    const dial      = document.getElementById('dial');
+    const knob      = document.getElementById('dialKnob');
+    const cards     = [...document.querySelectorAll('.card')];
+
+    let lastProgress = 0;
+
+    function clamp(n, min, max){ return Math.max(min, Math.min(max, n)); }
+
+    function computeProgress(){
+      const docTop   = window.scrollY || window.pageYOffset;
+      const top      = section.offsetTop;
+      const max      = section.scrollHeight - window.innerHeight;
+      const raw      = (docTop - top) / max;
+      return clamp(raw, 0, 1);
+    }
+
+    function update(){
+      const p = computeProgress();              
+      const dir = p >= lastProgress ? 1 : -1;   
+      lastProgress = p;
+
+      const maxTranslate = Math.max(0, track.scrollWidth - viewport.clientWidth);
+      const tx = -p * maxTranslate;
+      track.style.transform = `translate3d(${tx}px,0,0)`;
+
+      railFill.style.width = (p * 100) + '%';
+
+      const angle = (p * 360).toFixed(2) + 'deg';
+      dial.style.setProperty('--dial-angle', angle);
+      knob.style.transform =
+        `translate(-50%,-50%) rotate(${angle}) translateY(calc(-1 * (var(--dial-size) / 2 - 6px)))`;
+
+      const vw = viewport.getBoundingClientRect();
+      const leftBound  = vw.left + vw.width * 0.12;
+      const rightBound = vw.right - vw.width * 0.12;
+
+      cards.forEach(card => {
+        const r = card.getBoundingClientRect();
+        const mid = r.left + r.width/2;
+        const inView = mid > leftBound && mid < rightBound;
+
+        if(inView && !card.classList.contains('active')){
+          const offset = 80 * dir; 
+          card.style.transform = `translateX(${offset}px) scale(.98)`;
+          card.getBoundingClientRect();
+          card.classList.add('active');
+          card.style.transform = 'translateX(0) scale(1)';
+        }else if(!inView && card.classList.contains('active')){
+          const offset = -60 * dir;
+          card.classList.remove('active');
+          card.style.transform = `translateX(${offset}px) scale(.98)`;
+          card.style.opacity = '0';
+          setTimeout(()=>{ card.style.opacity = ''; }, 300);
+        }
+      });
+    }
+
+    const ro = new ResizeObserver(update);
+    ro.observe(viewport);
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('load',   update);
+  })();
+</script>
+
+
+
+
+
+
+
+<script>
+    $('.sd').click(function(){
+	    $('.hero, .content').addClass('scrolled');
+    });
+
+    $('.hero').mousewheel(function(e){
+        if( e.deltaY < 0 ){
+            $('.hero, .content').addClass('scrolled');
+            return false;
+        }
+    });
+    $(window).mousewheel(function(e){
+        if( $('.hero.scrolled').length ){
+            if( $(window).scrollTop() == 0 && e.deltaY > 0 ){
+                $('.hero, .content').removeClass('scrolled');
+            }
+        }
+    });
+</script>
+
+</body>
+
+</html>
+
+
+
+
+

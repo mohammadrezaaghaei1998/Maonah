@@ -1,0 +1,683 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Staging Template">
+    <meta name="keywords" content="Staging, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Maonah EC</title>
+     <link rel="icon" sizes="32x32" href="{% static 'img/logo2.png' %}" type="image/png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/elegant-icons.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slicknav.min.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}" type="text/css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+     <link rel="stylesheet" href="{% static 'css/aboutus.css' %}" type="text/css">
+
+
+    <!-- <style>
+         .section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      background-image: var(--bg-img, url("{% static 'img/project/project-p1.jpg' %}"));
+	  filter: brightness(0.6);
+      transition: background-image 1s ease-in-out, filter 0.4s;
+      z-index: 0;
+    }
+
+    </style> -->
+
+     <style>
+        .hero-inner{
+            /* background-image: url('https://images.unsplash.com/photo-1442188950719-e8a67aea613a?fit=crop&fm=jpg&h=975&q=80&w=1925'); */
+            background-image: url("{% static 'img/hero-index.jpg' %}");
+            background-size: cover;
+            background-position: center;
+            display: table;
+            width: 100%;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+        
+        }
+
+
+        .modal-backdrop.show {
+            opacity: .5;
+        }
+
+
+        .modal-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            width: 100vw;
+            height: 100vh;
+            background-color: #000;
+        }
+
+        #loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .building {
+            display: flex;
+            gap: 5px;
+        }
+
+        .block {
+            width: 30px;
+            height: 0;
+            background: #E47866;
+            animation: build 1s ease-in-out forwards;
+        }
+
+        .block:nth-child(1) { animation-delay: 0.2s; }
+        .block:nth-child(2) { animation-delay: 0.4s; }
+        .block:nth-child(3) { animation-delay: 0.6s; }
+        .block:nth-child(4) { animation-delay: 0.8s; }
+        .block:nth-child(5) { animation-delay: 1s; }
+
+            @keyframes build {
+            to {
+                height: 80px;
+            }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            font-family: "Josefin Sans", sans-serif;
+            font-size: 1.2rem;
+            color: #333;
+            letter-spacing: 2px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    
+
+
+    <a href="#" id='topBtn' class="go-top" >Back to Top</a>
+
+
+    <div id="loader">
+        <div class="building">
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+        </div>
+        <p class="loading-text">Designing your experience...</p>
+    </div>
+
+ 
+    <!-- Page Preloder -->
+    <!-- <div id="preloder">
+        <div class="loader"></div>
+    </div> -->
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="offcanvas__logo">
+            <a href="#"><img  src="{% static 'img/logo.png' %}" alt=""></a>
+        </div>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__widget">
+            <span>Call us for any questions</span>
+            <h4>+968 92195532</h4>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo">
+                        <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                     <nav class="header__menu mobile-menu">
+                       <ul>
+                            <li  class="active"><a href="{% url 'index' %}">Home</a></li>
+                            <li ><a href="{% url 'projects' %}">Projects</a></li>
+                            <li ><a href="{% url 'about' %} ">About</a></li>
+							 <li ><a href="{% url 'services' %}">Services</a></li>
+                             <li><a href="{% url 'our-team' %}">Team</a></li>
+                             <li><a href="{% url 'news' %}">News</a></li>
+                             <li><a href="{% url 'careers' %}">Careers</a></li>
+                            <li><a href="{% url 'contact' %}">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__widget">
+                        <span>Call us for any questions</span>
+                        <h4>+968 92195532</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+     
+
+
+
+
+
+    <!-- <div class="hero">
+        <div class="hero-inner">
+            <div class="hero-title">
+                <h1 class="text-light title font-2">Maonah Engineering Consultancy</h1>
+                <p class="text-capitalize text-light">here starts awesomeness</p>
+                <a href="{% url 'projects' %}" class="primary-btn" style="color: black;">See Project</a>
+            </div>
+            <a href="#" class="sd">Scroll Down</a>
+        </div>
+    </div> -->
+
+
+
+
+
+
+<div class="hero">
+    <div class="hero-inner">
+        <div class="hero-title">
+            <h1 class="text-light title font-2">Maonah Engineering Consultancy</h1>
+            <h2 class="text-capitalize text-light mt-5 mb-5">معونة للاستشارات الهندسية </h2>
+             <a href="{% url 'projects' %}" class="primary-btn" style="color: black;">See Project</a>
+
+              <a href="#" class="sd">Scroll Down</a>
+            <!-- New Text List -->
+           <ul class="hero-services ">
+                <!-- First set -->
+                <li><h2>Architecture</h2></li>
+                <li><h2>Interior Design</h2></li>
+                <li><h2>Engineering</h2></li>
+                <li><h2>Project Management</h2></li>
+            </ul>
+
+            <ul class="hero-services ">
+                <!-- Second set -->
+                <li><h2>Landscape</h2></li>
+                <li><h2>Refurbishment</h2></li>
+                <li><h2>Quantity Survey</h2></li>
+                <li><h2>Facility Management</h2></li>
+            </ul>
+
+            
+           
+        </div>
+       
+    </div>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const lists = document.querySelectorAll(".hero-services");
+  let current = 0;
+
+  function showNext() {
+    lists.forEach((list, index) => {
+      list.classList.toggle("active", index === current);
+    });
+    current = (current + 1) % lists.length;
+  }
+
+  showNext();
+  setInterval(showNext, 4000);
+});
+
+</script>
+
+
+
+
+<!-- 
+    <div class="content clearfix">
+
+        <section class="about spad ">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="about__text">
+                            <div class="section-title">
+                                <span>who are we</span>
+                                <h2> First Grade Engineering Consultancy firm</h2>
+                            </div>
+                            <div class="about__para__text">
+                                <p> A First Grade, Engineering Consultancy SME (Riyada) firm with a 
+                                    team of qualified Architects, Engineers, Project Managers, 
+                                    Interior Designers, Quantity Surveyors, MEP Engineers, 
+                                    Construction Managers, Technicians and Admins… 
+                                </p>
+                                <p>Managing various projects with Government organizations, 
+                                    Corporate firm, Retails, Individuals etc,..  well experienced in 
+                                    Hospitality, Commercial, Residential, Master planning, Industrial, 
+                                    Interiors, 
+                                    Mixed-use developments, Design/Build works, 
+                                    Refurbishments projects  and Architects of record works etc.
+                                </p>
+                            </div>
+                            <a href="#" class="primary-btn normal-btn">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about__pic">
+                            <div class="about__pic__inner">
+                                <img src="{% static 'img/about-pic.png' %}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div> -->
+    <div class="content clearfix">
+
+        <!-- Project Section Begin -->
+        <section class="project mb-5 " >
+            <div class="container-fluid ">
+                <div class="row">
+                    <div class="col-lg-12 text-center mt-5">
+                        <div class="section-title mt-5 ">
+                            <span>Our works</span>
+                            <h2>Latest projects</h2>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Grid -->
+                <div class="row project__slider owl-carousel">
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p1.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>RESIDENTIAL & COMMERCIAL</h5>
+                                <div class="team__btn text-center mt-2">
+                                    <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project1" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p2.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Exterior</span>
+                                <h5>THE NATIONAL MUSEUM</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project2" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p3.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p5.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p6.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p7.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p8.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="project__slider__item set-bg" data-setbg="{% static 'img/project/p4.png' %}">
+                            <div class="project__slider__item__hover">
+                                <span>Interior & Exterior</span>
+                                <h5>FOUR-STAR HOTEL, SUR</h5>
+                                <div class="team__btn text-center mt-2">
+                                <a href="javascript:void(0)" class="primary-btn normal-btn" data-project="project3" data-bs-toggle="modal" data-bs-target="#projectModal">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+    </div>
+    <!-- Modal -->
+        <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true" style="z-index: 999 !important;">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitle">Project Title</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="modalCarousel" class="owl-carousel owl-theme mb-3"></div>
+
+                        <div class="col-lg-12 mt-3">
+                            <p><strong>Client:</strong> <span id="modalClient"></span></p>
+                            <p><strong>Year:</strong> <span id="modalYear"></span></p>
+                            <p><strong>Description:</strong> <span id="modalDesc"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="projectsData" style="display: none;">
+            <div id="project1" data-title="RESIDENTIAL & COMMERCIAL" data-client="Residental & Commercial" data-year="2022" data-desc="Redevelopment of existing market street  to a modern, vibrant 
+                                                                                                                                        landmark gathering 
+                                                                                                                                        space for the community 
+                                                                                                                                        providing a platform for local 
+                                                                                                                                        businesses as well a must visit 
+                                                                                                                                        place in the region."></div>
+
+            <div id="project2" data-title="THE NATIONAL MUSEUM" data-client="THE NATIONAL MUSEUM" data-year="2021" data-desc="Consultancy services related to 
+                                                                                                                                        feasibility study, design new 
+                                                                                                                                        additional facilities for the 
+                                                                                                                                        purpose of museum artefacts 
+                                                                                                                                        along with other break-out 
+                                                                                                                                        spaces for the staff within the 
+                                                                                                                                        existing building." ></div>
+
+            <div id="project3" data-title="FOUR-STAR HOTEL, SUR" data-client="FOUR-STAR HOTEL, SUR" data-year="2023" data-desc="A brand new 120 keys, beach 
+                                                                                                                                        front four-star hotel located at 
+                                                                                                                                        Sur, Sultanate of Oman with all 
+                                                                                                                                        amenities such as swimming 
+                                                                                                                                        pool, ball room, multi-cuisine 
+                                                                                                                                        restaurants, gym, SPA and 
+                                                                                                                                        landscape…"></div>
+        </div>
+
+
+
+
+           
+       
+        <!-- Project Section End -->
+
+    
+
+
+ 
+
+
+        <!-- Footer Section Begin -->
+        <footer class="footer set-bg" data-setbg="{% static 'img/footer-bg.jpg' %}">
+                <div class="container">
+                
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="footer__about">
+                                <div class="footer__logo">
+                                    <a href="#"><img src="{% static 'img/logo.png' %}" alt=""></a>
+                                </div>
+                                <p> PO Box: 2143, PC: 113 AlKhuwair ,<br /> Muscat. Sultanate of Oman.</p>
+                            
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-3 col-sm-6">
+                            <div class="footer__widget">
+                                <h6>Find Us</h6>
+                                <p> 4th Floor, Al Madina Business Centre Muscat Grand Mall, Alkhuwair Sultanate of Oman</p>
+                            </div>
+                        </div>
+                    
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="footer__about">
+                                <div class="footer__widget">
+                                    <h6>Stay Connected</h6>
+                                
+                                </div>
+                            
+                                <div class="footer__social">
+                                    <a href="#"><i class="fa fa-facebook"></i></a>
+                                    <a href="#"><i class="fa fa-twitter"></i></a>
+                                    <a href="#"><i class="fa fa-instagram"></i></a>
+                                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="footer__address">
+                                <h6>Get In Touch</h6>
+                                <ul>
+                                    <li> E-mail: admin@maonahconsultants.com</li>
+                                    <li>Phone: +968 92195532</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="copyright">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 text-center mb-2">
+                                <div class="copyright__text">
+                                    <p>Copyright © 
+                                        
+                                        2025 Maonah EC. All rights reserved.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </footer>
+    <!-- Footer Section End -->
+
+
+
+
+
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- jQuery Mousewheel plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+
+    <!-- Js Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Js Plugins -->
+    <!-- <script src="{% static 'js/jquery-3.3.1.min.js' %}"></script> -->
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/jquery.slicknav.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/slick.min.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/header.js' %}"></script>
+    <script src="{% static 'js/backtoup.js' %}"></script>
+
+
+    <script>
+        document.getElementById("toggle-services").addEventListener("click", function () {
+            const hiddenServices = document.querySelectorAll(".services__item.hidden");
+            const btn = this;
+
+            if (btn.textContent === "View All") {
+                hiddenServices.forEach(item => item.classList.add("show"));
+                btn.textContent = "Show Less";
+            } else {
+                hiddenServices.forEach(item => item.classList.remove("show"));
+                btn.textContent = "View All";
+            }
+        });
+
+
+    </script>
+
+
+
+    <script>
+        const projectModalEl = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalClient = document.getElementById('modalClient');
+        const modalYear = document.getElementById('modalYear');
+        const modalDesc = document.getElementById('modalDesc');
+        const modalCarousel = document.getElementById('modalCarousel');
+
+        projectModalEl.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            const projectId = button.getAttribute('data-project');
+            const project = document.getElementById(projectId);
+
+            // Remove hover class from the clicked item
+            const clickedItem = button.closest('.project__slider__item');
+            clickedItem.classList.remove('hovered');
+
+            // Update modal text & carousel
+            modalTitle.textContent = project.dataset.title;
+            modalClient.textContent = project.dataset.client;
+            modalYear.textContent = project.dataset.year;
+            modalDesc.textContent = project.dataset.desc;
+
+            const images = project.dataset.images.split(',');
+            modalCarousel.innerHTML = '';
+            images.forEach(img => {
+                const item = document.createElement('div');
+                item.className = 'item';
+                item.innerHTML = `<img src="{% static '${img}' %}" class="w-100" />`;
+                modalCarousel.appendChild(item);
+            });
+
+            $(modalCarousel).trigger('destroy.owl.carousel');
+            $(modalCarousel).owlCarousel({
+                items: 3,
+                margin: 10,
+                loop: true,
+                nav: true,
+                dots: true
+            });
+            
+        });
+
+
+    </script>
+    <script>
+        $('.sd').click(function(){
+            $('.hero, .content').addClass('scrolled');
+        });
+
+        $('.hero').mousewheel(function(e){
+            if( e.deltaY < 0 ){
+                $('.hero, .content').addClass('scrolled');
+                return false;
+            }
+        });
+        $(window).mousewheel(function(e){
+            if( $('.hero.scrolled').length ){
+                if( $(window).scrollTop() == 0 && e.deltaY > 0 ){
+                    $('.hero, .content').removeClass('scrolled');
+                }
+            }
+        });
+    </script>
+
+
+    <script>
+        window.addEventListener("load", () => {
+            const loader = document.getElementById("loader");
+            const content = document.getElementById("content");
+
+            setTimeout(() => {
+            loader.style.opacity = "0";
+            loader.style.transition = "opacity 0.8s ease";
+            setTimeout(() => {
+                loader.style.display = "none";
+                content.style.display = "block";
+            }, 800);
+            }, 2000);
+        });
+    </script>
+
+
+
+</body>
+
+</html>
